@@ -1,0 +1,39 @@
+# register write sequence; fixed = set in every bitstream
+TIMER#0 fixed 
+WBSTAR#0 fixed 
+CMD#0 fixed 
+CMD#1 fixed 00 01 02
+FAR#0 fixed 
+RBCRC_SW#0 fixed 
+COR0#0 fixed 27 28 29
+COR1#0 fixed 22
+IDCODE#0 fixed 00 01 04 07 13 14 17 23 26
+CMD#2 fixed 00 03
+MASK#0 fixed 00
+CTL0#0 fixed 00 08
+MASK#1 fixed 
+CTL1#0 fixed 
+FAR#1 fixed 
+CMD#3 fixed 00
+CMD#4 fixed 01
+CMD#5 fixed 01
+CMD#6 fixed 00
+FAR#2 fixed 18 19 20 21 22 23 24 25 26
+MASK#2 fixed 00 08
+CTL0#1 fixed 00 08
+CMD#7 fixed 00 02
+# unexplained (varying, no option explains them)
+CMD#4:03 unexplained 2 of 87
+CMD#5:00 unexplained 2 of 87
+CMD#6:02 unexplained 2 of 87
+CMD#7:03 unexplained 2 of 87
+COR0#0:00 unexplained 1 of 67
+COR0#0:05 unexplained 7 of 71
+COR0#0:06 unexplained 6 of 61
+COR0#0:07 unexplained 8 of 75
+COR0#0:08 unexplained 17 of 73
+COR0#0:09 unexplained 11 of 82
+COR0#0:10 unexplained 17 of 78
+COR0#0:11 unexplained 22 of 83
+COR0#0:12 unexplained 2 of 90
+COR0#0:13 unexplained 2 of 47
