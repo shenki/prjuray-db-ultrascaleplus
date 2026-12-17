@@ -1,0 +1,52 @@
+{
+  "alternate_types": [],
+  "bels": {
+    "BUFCE": {
+      "is_routing": "0",
+      "type": "BUFCE_BUFCE_LEAF"
+    },
+    "CEINV": {
+      "is_routing": "1",
+      "type": "BUFCE_CEINV_LEAF"
+    },
+    "IINV": {
+      "is_routing": "1",
+      "type": "BUFCE_IINV_LEAF"
+    },
+    "LCLK_TEST_DELAY": {
+      "is_routing": "0",
+      "type": "LCLK_DELAY"
+    }
+  },
+  "site_pins": {
+    "CE_INT": {
+      "direction": "IN"
+    },
+    "CLK_CASC_IN": {
+      "direction": "IN"
+    },
+    "CLK_CASC_OUT": {
+      "direction": "OUT"
+    },
+    "CLK_IN": {
+      "direction": "IN"
+    },
+    "CLK_LEAF": {
+      "direction": "OUT"
+    },
+    "ENSEL_PROG": {
+      "direction": "IN"
+    }
+  },
+  "site_pips": {
+    "CEINV:CE_PREINV": {
+      "from_pin": "CE_PREINV",
+      "to_pin": "CE"
+    },
+    "IINV:I_PREINV": {
+      "from_pin": "I_PREINV",
+      "to_pin": "I"
+    }
+  },
+  "type": "BUFCE_LEAF"
+}

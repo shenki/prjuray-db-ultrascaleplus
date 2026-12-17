@@ -1,0 +1,12 @@
+{
+  "alternate_types": [],
+  "bels": {
+    "VREF": {
+      "is_routing": "0",
+      "type": "HDIOB_VREF"
+    }
+  },
+  "site_pins": {},
+  "site_pips": {},
+  "type": "HDIO_VREF"
+}

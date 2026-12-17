@@ -1,0 +1,1353 @@
+{
+  "alternate_types": [],
+  "bels": {
+    "GTYE4_COMMON": {
+      "is_routing": "0",
+      "type": "GTYE4_COMMON_GTYE4_COMMON"
+    },
+    "IBUFDS0_GTYE4": {
+      "is_routing": "0",
+      "type": "IBUFDS0_GTYE4"
+    },
+    "IBUFDS1_GTYE4": {
+      "is_routing": "0",
+      "type": "IBUFDS1_GTYE4"
+    },
+    "OBUFDS0_GTYE4": {
+      "is_routing": "0",
+      "type": "OBUFDS0_GTYE4"
+    },
+    "OBUFDS1_GTYE4": {
+      "is_routing": "0",
+      "type": "OBUFDS1_GTYE4"
+    },
+    "REFCLK0N": {
+      "is_routing": "0",
+      "type": "GTYE4_COMMON_PADN"
+    },
+    "REFCLK0P": {
+      "is_routing": "0",
+      "type": "GTYE4_COMMON_PADP"
+    },
+    "REFCLK1N": {
+      "is_routing": "0",
+      "type": "GTYE4_COMMON_PADN"
+    },
+    "REFCLK1P": {
+      "is_routing": "0",
+      "type": "GTYE4_COMMON_PADP"
+    }
+  },
+  "site_pins": {
+    "BGBYPASS_FS_1": {
+      "direction": "IN"
+    },
+    "BGRCALCTL_FS_1_0": {
+      "direction": "IN"
+    },
+    "BGRCALCTL_FS_1_1": {
+      "direction": "IN"
+    },
+    "BGRCALCTL_FS_1_2": {
+      "direction": "IN"
+    },
+    "BGRCALCTL_FS_1_3": {
+      "direction": "IN"
+    },
+    "BGRCALCTL_FS_1_4": {
+      "direction": "IN"
+    },
+    "BGRCALOVRDENB_FS_1": {
+      "direction": "IN"
+    },
+    "BGTESTEN_FS_1": {
+      "direction": "IN"
+    },
+    "COM0_REFCLKOUT0": {
+      "direction": "IN"
+    },
+    "COM0_REFCLKOUT1": {
+      "direction": "IN"
+    },
+    "COM0_REFCLKOUT2": {
+      "direction": "IN"
+    },
+    "COM0_REFCLKOUT3": {
+      "direction": "IN"
+    },
+    "COM0_REFCLKOUT4": {
+      "direction": "IN"
+    },
+    "COM0_REFCLKOUT5": {
+      "direction": "IN"
+    },
+    "COM2_REFCLKOUT0": {
+      "direction": "IN"
+    },
+    "COM2_REFCLKOUT1": {
+      "direction": "IN"
+    },
+    "COM2_REFCLKOUT2": {
+      "direction": "IN"
+    },
+    "COM2_REFCLKOUT3": {
+      "direction": "IN"
+    },
+    "COM2_REFCLKOUT4": {
+      "direction": "IN"
+    },
+    "COM2_REFCLKOUT5": {
+      "direction": "IN"
+    },
+    "CSSDSTOPCLKCM_FS_0": {
+      "direction": "IN"
+    },
+    "CSSDSTOPCLKCM_FS_1": {
+      "direction": "IN"
+    },
+    "CSSDSTOPCLKDONECM_SF_0": {
+      "direction": "OUT"
+    },
+    "CSSDSTOPCLKDONECM_SF_1": {
+      "direction": "OUT"
+    },
+    "DADDR_FS0": {
+      "direction": "IN"
+    },
+    "DADDR_FS1": {
+      "direction": "IN"
+    },
+    "DADDR_FS10": {
+      "direction": "IN"
+    },
+    "DADDR_FS11": {
+      "direction": "IN"
+    },
+    "DADDR_FS12": {
+      "direction": "IN"
+    },
+    "DADDR_FS13": {
+      "direction": "IN"
+    },
+    "DADDR_FS14": {
+      "direction": "IN"
+    },
+    "DADDR_FS15": {
+      "direction": "IN"
+    },
+    "DADDR_FS2": {
+      "direction": "IN"
+    },
+    "DADDR_FS3": {
+      "direction": "IN"
+    },
+    "DADDR_FS4": {
+      "direction": "IN"
+    },
+    "DADDR_FS5": {
+      "direction": "IN"
+    },
+    "DADDR_FS6": {
+      "direction": "IN"
+    },
+    "DADDR_FS7": {
+      "direction": "IN"
+    },
+    "DADDR_FS8": {
+      "direction": "IN"
+    },
+    "DADDR_FS9": {
+      "direction": "IN"
+    },
+    "DCLK_FS": {
+      "direction": "IN"
+    },
+    "DEN_FS": {
+      "direction": "IN"
+    },
+    "DI_FS0": {
+      "direction": "IN"
+    },
+    "DI_FS1": {
+      "direction": "IN"
+    },
+    "DI_FS10": {
+      "direction": "IN"
+    },
+    "DI_FS11": {
+      "direction": "IN"
+    },
+    "DI_FS12": {
+      "direction": "IN"
+    },
+    "DI_FS13": {
+      "direction": "IN"
+    },
+    "DI_FS14": {
+      "direction": "IN"
+    },
+    "DI_FS15": {
+      "direction": "IN"
+    },
+    "DI_FS2": {
+      "direction": "IN"
+    },
+    "DI_FS3": {
+      "direction": "IN"
+    },
+    "DI_FS4": {
+      "direction": "IN"
+    },
+    "DI_FS5": {
+      "direction": "IN"
+    },
+    "DI_FS6": {
+      "direction": "IN"
+    },
+    "DI_FS7": {
+      "direction": "IN"
+    },
+    "DI_FS8": {
+      "direction": "IN"
+    },
+    "DI_FS9": {
+      "direction": "IN"
+    },
+    "DMONOUT_QDCM_SF_0_0": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_0_1": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_0_2": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_0_3": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_0_4": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_0_5": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_0_6": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_0_7": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_1_0": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_1_1": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_1_2": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_1_3": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_1_4": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_1_5": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_1_6": {
+      "direction": "OUT"
+    },
+    "DMONOUT_QDCM_SF_1_7": {
+      "direction": "OUT"
+    },
+    "DRDY_SF": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF0": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF1": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF10": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF11": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF12": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF13": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF14": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF15": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF2": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF3": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF4": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF5": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF6": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF7": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF8": {
+      "direction": "OUT"
+    },
+    "DRPDO_SF9": {
+      "direction": "OUT"
+    },
+    "DWE_FS": {
+      "direction": "IN"
+    },
+    "HROW_TEST_CK_FS_0": {
+      "direction": "IN"
+    },
+    "HROW_TEST_CK_FS_1": {
+      "direction": "IN"
+    },
+    "MGTREFCLK0": {
+      "direction": "OUT"
+    },
+    "MGTREFCLK1": {
+      "direction": "OUT"
+    },
+    "MGTREFCLKFA_SF_0": {
+      "direction": "OUT"
+    },
+    "MGTREFCLKFA_SF_1": {
+      "direction": "OUT"
+    },
+    "PWRDNBGB_FS_1": {
+      "direction": "IN"
+    },
+    "QDCLKPINSPRD0_FS_0": {
+      "direction": "IN"
+    },
+    "QDCLKPINSPRD0_FS_1": {
+      "direction": "IN"
+    },
+    "QDCLKPINSPRD1_FS_0": {
+      "direction": "IN"
+    },
+    "QDCLKPINSPRD1_FS_1": {
+      "direction": "IN"
+    },
+    "QDCMREFCLK_INT_0": {
+      "direction": "OUT"
+    },
+    "QDCMREFCLK_INT_1": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_0_0": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_0_1": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_0_2": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_0_3": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_0_4": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_0_5": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_0_6": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_0_7": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_1_0": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_1_1": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_1_2": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_1_3": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_1_4": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_1_5": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_1_6": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDOUT_SF_1_7": {
+      "direction": "OUT"
+    },
+    "QDCMRSVDPIN_FS_0_0": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_0_1": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_0_2": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_0_3": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_0_4": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_0_5": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_0_6": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_0_7": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_1_0": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_1_1": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_1_2": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_1_3": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_1_4": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_1_5": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_1_6": {
+      "direction": "IN"
+    },
+    "QDCMRSVDPIN_FS_1_7": {
+      "direction": "IN"
+    },
+    "QDCOREREFCLK_FS_0": {
+      "direction": "IN"
+    },
+    "QDCOREREFCLK_FS_1": {
+      "direction": "IN"
+    },
+    "QDPINSPRD_FS_0_0": {
+      "direction": "IN"
+    },
+    "QDPINSPRD_FS_0_1": {
+      "direction": "IN"
+    },
+    "QDPINSPRD_FS_0_2": {
+      "direction": "IN"
+    },
+    "QDPINSPRD_FS_0_3": {
+      "direction": "IN"
+    },
+    "QDPINSPRD_FS_0_4": {
+      "direction": "IN"
+    },
+    "QDPINSPRD_FS_1_0": {
+      "direction": "IN"
+    },
+    "QDPINSPRD_FS_1_1": {
+      "direction": "IN"
+    },
+    "QDPINSPRD_FS_1_2": {
+      "direction": "IN"
+    },
+    "QDPINSPRD_FS_1_3": {
+      "direction": "IN"
+    },
+    "QDPINSPRD_FS_1_4": {
+      "direction": "IN"
+    },
+    "QDPLLCLK0P_0": {
+      "direction": "OUT"
+    },
+    "QDPLLCLK0P_1": {
+      "direction": "OUT"
+    },
+    "QDPMAPINRSVD_FS_0_0": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_0_1": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_0_2": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_0_3": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_0_4": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_0_5": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_0_6": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_0_7": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_1_0": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_1_1": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_1_2": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_1_3": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_1_4": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_1_5": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_1_6": {
+      "direction": "IN"
+    },
+    "QDPMAPINRSVD_FS_1_7": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS0": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS1": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS10": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS11": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS12": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS13": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS2": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS3": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS4": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS5": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS6": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS7": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS8": {
+      "direction": "IN"
+    },
+    "QDPMASCANCLK_FS9": {
+      "direction": "IN"
+    },
+    "QDPMASCANENB_FS": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS0": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS1": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS10": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS11": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS12": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS13": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS2": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS3": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS4": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS5": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS6": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS7": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS8": {
+      "direction": "IN"
+    },
+    "QDPMASCANIN_FS9": {
+      "direction": "IN"
+    },
+    "QDPMASCANMODEB_FS": {
+      "direction": "IN"
+    },
+    "QDPMASCANOUT_SF0": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF1": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF10": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF11": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF12": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF13": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF2": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF3": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF4": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF5": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF6": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF7": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF8": {
+      "direction": "OUT"
+    },
+    "QDPMASCANOUT_SF9": {
+      "direction": "OUT"
+    },
+    "QDPMASCANRSTEN_FS": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_0_0": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_0_1": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_0_2": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_0_3": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_0_4": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_0_5": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_0_6": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_0_7": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_1_0": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_1_1": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_1_2": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_1_3": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_1_4": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_1_5": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_1_6": {
+      "direction": "IN"
+    },
+    "QPLFBDIV_FS_1_7": {
+      "direction": "IN"
+    },
+    "QPLFBLOSS_SF_0": {
+      "direction": "OUT"
+    },
+    "QPLFBLOSS_SF_1": {
+      "direction": "OUT"
+    },
+    "QPLFREQLOCK_SF_0": {
+      "direction": "OUT"
+    },
+    "QPLFREQLOCK_SF_1": {
+      "direction": "OUT"
+    },
+    "QPLLDMONCLK_FS_0": {
+      "direction": "IN"
+    },
+    "QPLLDMONCLK_FS_1": {
+      "direction": "IN"
+    },
+    "QPLLKDETEN_FS_0": {
+      "direction": "IN"
+    },
+    "QPLLKDETEN_FS_1": {
+      "direction": "IN"
+    },
+    "QPLPWRDN_FS_0": {
+      "direction": "IN"
+    },
+    "QPLPWRDN_FS_1": {
+      "direction": "IN"
+    },
+    "QPLREFDYN_FS_0_0": {
+      "direction": "IN"
+    },
+    "QPLREFDYN_FS_0_1": {
+      "direction": "IN"
+    },
+    "QPLREFDYN_FS_0_2": {
+      "direction": "IN"
+    },
+    "QPLREFDYN_FS_1_0": {
+      "direction": "IN"
+    },
+    "QPLREFDYN_FS_1_1": {
+      "direction": "IN"
+    },
+    "QPLREFDYN_FS_1_2": {
+      "direction": "IN"
+    },
+    "QPLREFLOSS_SF_0": {
+      "direction": "OUT"
+    },
+    "QPLREFLOSS_SF_1": {
+      "direction": "OUT"
+    },
+    "QPLRESET_FS_0": {
+      "direction": "IN"
+    },
+    "QPLRESET_FS_1": {
+      "direction": "IN"
+    },
+    "RCALENB_FS_1": {
+      "direction": "IN"
+    },
+    "REFCLK2HROW0": {
+      "direction": "OUT"
+    },
+    "REFCLK2HROW1": {
+      "direction": "OUT"
+    },
+    "REFCLKPD_FS_0": {
+      "direction": "IN"
+    },
+    "REFCLKPD_FS_1": {
+      "direction": "IN"
+    },
+    "RXRECCLK0": {
+      "direction": "IN"
+    },
+    "RXRECCLK1": {
+      "direction": "IN"
+    },
+    "RXRECCLK2": {
+      "direction": "IN"
+    },
+    "RXRECCLK3": {
+      "direction": "IN"
+    },
+    "SARC_CLK0": {
+      "direction": "OUT"
+    },
+    "SARC_CLK1": {
+      "direction": "OUT"
+    },
+    "SARC_CLK2": {
+      "direction": "OUT"
+    },
+    "SARC_CLK3": {
+      "direction": "OUT"
+    },
+    "SDMDATA_FS_0_0": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_1": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_10": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_11": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_12": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_13": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_14": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_15": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_16": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_17": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_18": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_19": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_2": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_20": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_21": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_22": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_23": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_24": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_3": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_4": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_5": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_6": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_7": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_8": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_0_9": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_0": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_1": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_10": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_11": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_12": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_13": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_14": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_15": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_16": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_17": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_18": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_19": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_2": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_20": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_21": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_22": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_23": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_24": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_3": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_4": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_5": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_6": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_7": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_8": {
+      "direction": "IN"
+    },
+    "SDMDATA_FS_1_9": {
+      "direction": "IN"
+    },
+    "SDMFINALOUT_SF_0_0": {
+      "direction": "OUT"
+    },
+    "SDMFINALOUT_SF_0_1": {
+      "direction": "OUT"
+    },
+    "SDMFINALOUT_SF_0_2": {
+      "direction": "OUT"
+    },
+    "SDMFINALOUT_SF_0_3": {
+      "direction": "OUT"
+    },
+    "SDMFINALOUT_SF_1_0": {
+      "direction": "OUT"
+    },
+    "SDMFINALOUT_SF_1_1": {
+      "direction": "OUT"
+    },
+    "SDMFINALOUT_SF_1_2": {
+      "direction": "OUT"
+    },
+    "SDMFINALOUT_SF_1_3": {
+      "direction": "OUT"
+    },
+    "SDMRESET_FS_0": {
+      "direction": "IN"
+    },
+    "SDMRESET_FS_1": {
+      "direction": "IN"
+    },
+    "SDMTESTDATA_SF_0_0": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_1": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_10": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_11": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_12": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_13": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_14": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_2": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_3": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_4": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_5": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_6": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_7": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_8": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_0_9": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_0": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_1": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_10": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_11": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_12": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_13": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_14": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_2": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_3": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_4": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_5": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_6": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_7": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_8": {
+      "direction": "OUT"
+    },
+    "SDMTESTDATA_SF_1_9": {
+      "direction": "OUT"
+    },
+    "SDMTOGGLE_FS_0": {
+      "direction": "IN"
+    },
+    "SDMTOGGLE_FS_1": {
+      "direction": "IN"
+    },
+    "SDMWIDTH_FS_0_0": {
+      "direction": "IN"
+    },
+    "SDMWIDTH_FS_0_1": {
+      "direction": "IN"
+    },
+    "SDMWIDTH_FS_1_0": {
+      "direction": "IN"
+    },
+    "SDMWIDTH_FS_1_1": {
+      "direction": "IN"
+    },
+    "TXRATE_CM_FS_0_0": {
+      "direction": "IN"
+    },
+    "TXRATE_CM_FS_0_1": {
+      "direction": "IN"
+    },
+    "TXRATE_CM_FS_0_2": {
+      "direction": "IN"
+    },
+    "TXRATE_CM_FS_1_0": {
+      "direction": "IN"
+    },
+    "TXRATE_CM_FS_1_1": {
+      "direction": "IN"
+    },
+    "TXRATE_CM_FS_1_2": {
+      "direction": "IN"
+    },
+    "UB_ENABLE_FS": {
+      "direction": "IN"
+    },
+    "UB_GPI_FS0": {
+      "direction": "IN"
+    },
+    "UB_GPI_FS1": {
+      "direction": "IN"
+    },
+    "UB_INTR_FS0": {
+      "direction": "IN"
+    },
+    "UB_INTR_FS1": {
+      "direction": "IN"
+    },
+    "UB_IOLMBRST_FS": {
+      "direction": "IN"
+    },
+    "UB_MBRST_FS": {
+      "direction": "IN"
+    },
+    "UB_MDMCAPTURE_FS": {
+      "direction": "IN"
+    },
+    "UB_MDMDBGRST_FS": {
+      "direction": "IN"
+    },
+    "UB_MDMDBGUPDATE_FS": {
+      "direction": "IN"
+    },
+    "UB_MDMREGEN_FS0": {
+      "direction": "IN"
+    },
+    "UB_MDMREGEN_FS1": {
+      "direction": "IN"
+    },
+    "UB_MDMREGEN_FS2": {
+      "direction": "IN"
+    },
+    "UB_MDMREGEN_FS3": {
+      "direction": "IN"
+    },
+    "UB_MDMSHIFT_FS": {
+      "direction": "IN"
+    },
+    "UB_MDMSYSRST_FS": {
+      "direction": "IN"
+    },
+    "UB_MDMTCK_FS": {
+      "direction": "IN"
+    },
+    "UB_MDMTDI_FS": {
+      "direction": "IN"
+    },
+    "UB_MDMTDO_SF": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF0": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF1": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF10": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF11": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF12": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF13": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF14": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF15": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF2": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF3": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF4": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF5": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF6": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF7": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF8": {
+      "direction": "OUT"
+    },
+    "UB_OUTDADDR_SF9": {
+      "direction": "OUT"
+    },
+    "UB_OUTDEN_SF": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF0": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF1": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF10": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF11": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF12": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF13": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF14": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF15": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF2": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF3": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF4": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF5": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF6": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF7": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF8": {
+      "direction": "OUT"
+    },
+    "UB_OUTDI_SF9": {
+      "direction": "OUT"
+    },
+    "UB_OUTDO_FS0": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS1": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS10": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS11": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS12": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS13": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS14": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS15": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS2": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS3": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS4": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS5": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS6": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS7": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS8": {
+      "direction": "IN"
+    },
+    "UB_OUTDO_FS9": {
+      "direction": "IN"
+    },
+    "UB_OUTDRDY_FS": {
+      "direction": "IN"
+    },
+    "UB_OUTDWE_SF": {
+      "direction": "OUT"
+    },
+    "UB_RSVDIN_FS": {
+      "direction": "IN"
+    },
+    "UB_RSVDOUT_SF": {
+      "direction": "OUT"
+    },
+    "UB_TXUART_SF": {
+      "direction": "OUT"
+    }
+  },
+  "site_pips": {},
+  "type": "GTYE4_COMMON"
+}

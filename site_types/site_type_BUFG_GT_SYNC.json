@@ -1,0 +1,28 @@
+{
+  "alternate_types": [],
+  "bels": {
+    "BUFG_GT_SYNC": {
+      "is_routing": "0",
+      "type": "BUFG_GT_BUFG_GT_SYNC"
+    }
+  },
+  "site_pins": {
+    "CE_IN": {
+      "direction": "IN"
+    },
+    "CE_OUT": {
+      "direction": "OUT"
+    },
+    "CLK_IN": {
+      "direction": "IN"
+    },
+    "RST_IN": {
+      "direction": "IN"
+    },
+    "RST_OUT": {
+      "direction": "OUT"
+    }
+  },
+  "site_pips": {},
+  "type": "BUFG_GT_SYNC"
+}

@@ -1,0 +1,1882 @@
+{
+  "pips": {
+    "CLEM_R.CLE_CLE_M_SITE_0_A1->>CLE_CLE_M_SITE_0_AMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_AMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_A1->>CLE_CLE_M_SITE_0_A_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_A_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_A2->>CLE_CLE_M_SITE_0_AMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_AMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_A2->>CLE_CLE_M_SITE_0_A_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_A_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_A3->>CLE_CLE_M_SITE_0_AMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_AMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_A3->>CLE_CLE_M_SITE_0_A_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_A_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_A4->>CLE_CLE_M_SITE_0_AMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_AMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_A4->>CLE_CLE_M_SITE_0_A_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_A_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_A5->>CLE_CLE_M_SITE_0_AMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_AMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_A5->>CLE_CLE_M_SITE_0_A_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_A_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_A6->>CLE_CLE_M_SITE_0_AMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_AMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_A6->>CLE_CLE_M_SITE_0_A_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_A_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_A6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B1->>CLE_CLE_M_SITE_0_BMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_BMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B1->>CLE_CLE_M_SITE_0_B_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_B_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B2->>CLE_CLE_M_SITE_0_BMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_BMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B2->>CLE_CLE_M_SITE_0_B_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_B_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B3->>CLE_CLE_M_SITE_0_BMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_BMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B3->>CLE_CLE_M_SITE_0_B_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_B_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B4->>CLE_CLE_M_SITE_0_BMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_BMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B4->>CLE_CLE_M_SITE_0_B_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_B_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B5->>CLE_CLE_M_SITE_0_BMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_BMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B5->>CLE_CLE_M_SITE_0_B_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_B_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B6->>CLE_CLE_M_SITE_0_BMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_BMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_B6->>CLE_CLE_M_SITE_0_B_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_B_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_B6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C1->>CLE_CLE_M_SITE_0_CMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_CMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C1->>CLE_CLE_M_SITE_0_C_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_C_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C2->>CLE_CLE_M_SITE_0_CMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_CMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C2->>CLE_CLE_M_SITE_0_C_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_C_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C3->>CLE_CLE_M_SITE_0_CMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_CMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C3->>CLE_CLE_M_SITE_0_C_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_C_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C4->>CLE_CLE_M_SITE_0_CMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_CMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C4->>CLE_CLE_M_SITE_0_C_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_C_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C5->>CLE_CLE_M_SITE_0_CMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_CMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C5->>CLE_CLE_M_SITE_0_C_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_C_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C6->>CLE_CLE_M_SITE_0_CMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_CMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_C6->>CLE_CLE_M_SITE_0_C_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_C_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_C6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_CIN->CLE_CLE_M_SITE_0_CIN_PIN": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_CIN_PIN",
+      "is_directional": "1",
+      "is_pseudo": "0",
+      "src_wire": "CLE_CLE_M_SITE_0_CIN"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D1->>CLE_CLE_M_SITE_0_DMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_DMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D1->>CLE_CLE_M_SITE_0_D_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_D_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D2->>CLE_CLE_M_SITE_0_DMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_DMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D2->>CLE_CLE_M_SITE_0_D_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_D_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D3->>CLE_CLE_M_SITE_0_DMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_DMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D3->>CLE_CLE_M_SITE_0_D_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_D_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D4->>CLE_CLE_M_SITE_0_DMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_DMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D4->>CLE_CLE_M_SITE_0_D_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_D_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D5->>CLE_CLE_M_SITE_0_DMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_DMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D5->>CLE_CLE_M_SITE_0_D_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_D_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D6->>CLE_CLE_M_SITE_0_DMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_DMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_D6->>CLE_CLE_M_SITE_0_D_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_D_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_D6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E1->>CLE_CLE_M_SITE_0_EMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_EMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E1->>CLE_CLE_M_SITE_0_E_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_E_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E2->>CLE_CLE_M_SITE_0_EMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_EMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E2->>CLE_CLE_M_SITE_0_E_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_E_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E3->>CLE_CLE_M_SITE_0_EMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_EMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E3->>CLE_CLE_M_SITE_0_E_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_E_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E4->>CLE_CLE_M_SITE_0_EMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_EMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E4->>CLE_CLE_M_SITE_0_E_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_E_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E5->>CLE_CLE_M_SITE_0_EMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_EMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E5->>CLE_CLE_M_SITE_0_E_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_E_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E6->>CLE_CLE_M_SITE_0_EMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_EMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_E6->>CLE_CLE_M_SITE_0_E_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_E_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_E6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F1->>CLE_CLE_M_SITE_0_FMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_FMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F1->>CLE_CLE_M_SITE_0_F_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_F_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F2->>CLE_CLE_M_SITE_0_FMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_FMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F2->>CLE_CLE_M_SITE_0_F_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_F_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F3->>CLE_CLE_M_SITE_0_FMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_FMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F3->>CLE_CLE_M_SITE_0_F_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_F_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F4->>CLE_CLE_M_SITE_0_FMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_FMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F4->>CLE_CLE_M_SITE_0_F_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_F_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F5->>CLE_CLE_M_SITE_0_FMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_FMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F5->>CLE_CLE_M_SITE_0_F_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_F_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F6->>CLE_CLE_M_SITE_0_FMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_FMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_F6->>CLE_CLE_M_SITE_0_F_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_F_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_F6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G1->>CLE_CLE_M_SITE_0_GMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_GMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G1->>CLE_CLE_M_SITE_0_G_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_G_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G2->>CLE_CLE_M_SITE_0_GMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_GMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G2->>CLE_CLE_M_SITE_0_G_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_G_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G3->>CLE_CLE_M_SITE_0_GMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_GMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G3->>CLE_CLE_M_SITE_0_G_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_G_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G4->>CLE_CLE_M_SITE_0_GMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_GMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G4->>CLE_CLE_M_SITE_0_G_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_G_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G5->>CLE_CLE_M_SITE_0_GMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_GMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G5->>CLE_CLE_M_SITE_0_G_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_G_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G6->>CLE_CLE_M_SITE_0_GMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_GMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_G6->>CLE_CLE_M_SITE_0_G_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_G_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_G6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H1->>CLE_CLE_M_SITE_0_HMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_HMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H1->>CLE_CLE_M_SITE_0_H_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_H_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H1"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H2->>CLE_CLE_M_SITE_0_HMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_HMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H2->>CLE_CLE_M_SITE_0_H_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_H_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H2"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H3->>CLE_CLE_M_SITE_0_HMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_HMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H3->>CLE_CLE_M_SITE_0_H_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_H_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H3"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H4->>CLE_CLE_M_SITE_0_HMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_HMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H4->>CLE_CLE_M_SITE_0_H_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_H_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H4"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H5->>CLE_CLE_M_SITE_0_HMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_HMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H5->>CLE_CLE_M_SITE_0_H_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_H_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H5"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H6->>CLE_CLE_M_SITE_0_HMUX": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_HMUX",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H6"
+    },
+    "CLEM_R.CLE_CLE_M_SITE_0_H6->>CLE_CLE_M_SITE_0_H_O": {
+      "can_invert": "0",
+      "dst_wire": "CLE_CLE_M_SITE_0_H_O",
+      "is_directional": "1",
+      "is_pseudo": "1",
+      "src_wire": "CLE_CLE_M_SITE_0_H6"
+    }
+  },
+  "sites": [
+    {
+      "name": "X0Y0",
+      "prefix": "SLICE",
+      "site_pins": {
+        "SLICE_X103Y119/A1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A1"
+        },
+        "SLICE_X103Y119/A2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A2"
+        },
+        "SLICE_X103Y119/A3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A3"
+        },
+        "SLICE_X103Y119/A4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A4"
+        },
+        "SLICE_X103Y119/A5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A5"
+        },
+        "SLICE_X103Y119/A6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A6"
+        },
+        "SLICE_X103Y119/AMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_AMUX"
+        },
+        "SLICE_X103Y119/AQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_AQ"
+        },
+        "SLICE_X103Y119/AQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_AQ2"
+        },
+        "SLICE_X103Y119/AX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_AX"
+        },
+        "SLICE_X103Y119/A_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A_I"
+        },
+        "SLICE_X103Y119/A_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_A_O"
+        },
+        "SLICE_X103Y119/B1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B1"
+        },
+        "SLICE_X103Y119/B2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B2"
+        },
+        "SLICE_X103Y119/B3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B3"
+        },
+        "SLICE_X103Y119/B4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B4"
+        },
+        "SLICE_X103Y119/B5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B5"
+        },
+        "SLICE_X103Y119/B6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B6"
+        },
+        "SLICE_X103Y119/BMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_BMUX"
+        },
+        "SLICE_X103Y119/BQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_BQ"
+        },
+        "SLICE_X103Y119/BQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_BQ2"
+        },
+        "SLICE_X103Y119/BX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_BX"
+        },
+        "SLICE_X103Y119/B_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B_I"
+        },
+        "SLICE_X103Y119/B_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_B_O"
+        },
+        "SLICE_X103Y119/C1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C1"
+        },
+        "SLICE_X103Y119/C2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C2"
+        },
+        "SLICE_X103Y119/C3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C3"
+        },
+        "SLICE_X103Y119/C4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C4"
+        },
+        "SLICE_X103Y119/C5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C5"
+        },
+        "SLICE_X103Y119/C6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C6"
+        },
+        "SLICE_X103Y119/CIN": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CIN_PIN"
+        },
+        "SLICE_X103Y119/CKEN1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CKEN1"
+        },
+        "SLICE_X103Y119/CKEN2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CKEN2"
+        },
+        "SLICE_X103Y119/CKEN3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CKEN3"
+        },
+        "SLICE_X103Y119/CKEN4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CKEN4"
+        },
+        "SLICE_X103Y119/CLK1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CLK1"
+        },
+        "SLICE_X103Y119/CLK2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CLK2"
+        },
+        "SLICE_X103Y119/CMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_CMUX"
+        },
+        "SLICE_X103Y119/COUT": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_COUT"
+        },
+        "SLICE_X103Y119/CQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_CQ"
+        },
+        "SLICE_X103Y119/CQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_CQ2"
+        },
+        "SLICE_X103Y119/CX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CX"
+        },
+        "SLICE_X103Y119/C_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C_I"
+        },
+        "SLICE_X103Y119/C_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_C_O"
+        },
+        "SLICE_X103Y119/D1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D1"
+        },
+        "SLICE_X103Y119/D2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D2"
+        },
+        "SLICE_X103Y119/D3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D3"
+        },
+        "SLICE_X103Y119/D4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D4"
+        },
+        "SLICE_X103Y119/D5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D5"
+        },
+        "SLICE_X103Y119/D6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D6"
+        },
+        "SLICE_X103Y119/DMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_DMUX"
+        },
+        "SLICE_X103Y119/DQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_DQ"
+        },
+        "SLICE_X103Y119/DQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_DQ2"
+        },
+        "SLICE_X103Y119/DX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_DX"
+        },
+        "SLICE_X103Y119/D_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D_I"
+        },
+        "SLICE_X103Y119/D_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_D_O"
+        },
+        "SLICE_X103Y119/E1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E1"
+        },
+        "SLICE_X103Y119/E2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E2"
+        },
+        "SLICE_X103Y119/E3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E3"
+        },
+        "SLICE_X103Y119/E4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E4"
+        },
+        "SLICE_X103Y119/E5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E5"
+        },
+        "SLICE_X103Y119/E6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E6"
+        },
+        "SLICE_X103Y119/EMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_EMUX"
+        },
+        "SLICE_X103Y119/EQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_EQ"
+        },
+        "SLICE_X103Y119/EQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_EQ2"
+        },
+        "SLICE_X103Y119/EX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_EX"
+        },
+        "SLICE_X103Y119/E_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E_I"
+        },
+        "SLICE_X103Y119/E_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_E_O"
+        },
+        "SLICE_X103Y119/F1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F1"
+        },
+        "SLICE_X103Y119/F2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F2"
+        },
+        "SLICE_X103Y119/F3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F3"
+        },
+        "SLICE_X103Y119/F4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F4"
+        },
+        "SLICE_X103Y119/F5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F5"
+        },
+        "SLICE_X103Y119/F6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F6"
+        },
+        "SLICE_X103Y119/FMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_FMUX"
+        },
+        "SLICE_X103Y119/FQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_FQ"
+        },
+        "SLICE_X103Y119/FQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_FQ2"
+        },
+        "SLICE_X103Y119/FX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_FX"
+        },
+        "SLICE_X103Y119/F_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F_I"
+        },
+        "SLICE_X103Y119/F_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_F_O"
+        },
+        "SLICE_X103Y119/G1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G1"
+        },
+        "SLICE_X103Y119/G2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G2"
+        },
+        "SLICE_X103Y119/G3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G3"
+        },
+        "SLICE_X103Y119/G4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G4"
+        },
+        "SLICE_X103Y119/G5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G5"
+        },
+        "SLICE_X103Y119/G6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G6"
+        },
+        "SLICE_X103Y119/GMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_GMUX"
+        },
+        "SLICE_X103Y119/GQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_GQ"
+        },
+        "SLICE_X103Y119/GQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_GQ2"
+        },
+        "SLICE_X103Y119/GX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_GX"
+        },
+        "SLICE_X103Y119/G_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G_I"
+        },
+        "SLICE_X103Y119/G_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_G_O"
+        },
+        "SLICE_X103Y119/H1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H1"
+        },
+        "SLICE_X103Y119/H2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H2"
+        },
+        "SLICE_X103Y119/H3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H3"
+        },
+        "SLICE_X103Y119/H4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H4"
+        },
+        "SLICE_X103Y119/H5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H5"
+        },
+        "SLICE_X103Y119/H6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H6"
+        },
+        "SLICE_X103Y119/HMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_HMUX"
+        },
+        "SLICE_X103Y119/HQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_HQ"
+        },
+        "SLICE_X103Y119/HQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_HQ2"
+        },
+        "SLICE_X103Y119/HX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_HX"
+        },
+        "SLICE_X103Y119/H_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H_I"
+        },
+        "SLICE_X103Y119/H_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_H_O"
+        },
+        "SLICE_X103Y119/LCLK": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_LCLK"
+        },
+        "SLICE_X103Y119/SRST1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_SRST1"
+        },
+        "SLICE_X103Y119/SRST2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_SRST2"
+        },
+        "SLICE_X103Y119/WCKEN": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_WCKEN"
+        },
+        "SLICE_X103Y239/A1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A1"
+        },
+        "SLICE_X103Y239/A2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A2"
+        },
+        "SLICE_X103Y239/A3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A3"
+        },
+        "SLICE_X103Y239/A4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A4"
+        },
+        "SLICE_X103Y239/A5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A5"
+        },
+        "SLICE_X103Y239/A6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A6"
+        },
+        "SLICE_X103Y239/AMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_AMUX"
+        },
+        "SLICE_X103Y239/AQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_AQ"
+        },
+        "SLICE_X103Y239/AQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_AQ2"
+        },
+        "SLICE_X103Y239/AX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_AX"
+        },
+        "SLICE_X103Y239/A_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_A_I"
+        },
+        "SLICE_X103Y239/A_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_A_O"
+        },
+        "SLICE_X103Y239/B1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B1"
+        },
+        "SLICE_X103Y239/B2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B2"
+        },
+        "SLICE_X103Y239/B3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B3"
+        },
+        "SLICE_X103Y239/B4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B4"
+        },
+        "SLICE_X103Y239/B5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B5"
+        },
+        "SLICE_X103Y239/B6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B6"
+        },
+        "SLICE_X103Y239/BMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_BMUX"
+        },
+        "SLICE_X103Y239/BQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_BQ"
+        },
+        "SLICE_X103Y239/BQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_BQ2"
+        },
+        "SLICE_X103Y239/BX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_BX"
+        },
+        "SLICE_X103Y239/B_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_B_I"
+        },
+        "SLICE_X103Y239/B_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_B_O"
+        },
+        "SLICE_X103Y239/C1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C1"
+        },
+        "SLICE_X103Y239/C2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C2"
+        },
+        "SLICE_X103Y239/C3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C3"
+        },
+        "SLICE_X103Y239/C4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C4"
+        },
+        "SLICE_X103Y239/C5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C5"
+        },
+        "SLICE_X103Y239/C6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C6"
+        },
+        "SLICE_X103Y239/CIN": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CIN_PIN"
+        },
+        "SLICE_X103Y239/CKEN1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CKEN1"
+        },
+        "SLICE_X103Y239/CKEN2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CKEN2"
+        },
+        "SLICE_X103Y239/CKEN3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CKEN3"
+        },
+        "SLICE_X103Y239/CKEN4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CKEN4"
+        },
+        "SLICE_X103Y239/CLK1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CLK1"
+        },
+        "SLICE_X103Y239/CLK2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CLK2"
+        },
+        "SLICE_X103Y239/CMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_CMUX"
+        },
+        "SLICE_X103Y239/COUT": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_COUT"
+        },
+        "SLICE_X103Y239/CQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_CQ"
+        },
+        "SLICE_X103Y239/CQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_CQ2"
+        },
+        "SLICE_X103Y239/CX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_CX"
+        },
+        "SLICE_X103Y239/C_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_C_I"
+        },
+        "SLICE_X103Y239/C_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_C_O"
+        },
+        "SLICE_X103Y239/D1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D1"
+        },
+        "SLICE_X103Y239/D2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D2"
+        },
+        "SLICE_X103Y239/D3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D3"
+        },
+        "SLICE_X103Y239/D4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D4"
+        },
+        "SLICE_X103Y239/D5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D5"
+        },
+        "SLICE_X103Y239/D6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D6"
+        },
+        "SLICE_X103Y239/DMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_DMUX"
+        },
+        "SLICE_X103Y239/DQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_DQ"
+        },
+        "SLICE_X103Y239/DQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_DQ2"
+        },
+        "SLICE_X103Y239/DX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_DX"
+        },
+        "SLICE_X103Y239/D_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_D_I"
+        },
+        "SLICE_X103Y239/D_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_D_O"
+        },
+        "SLICE_X103Y239/E1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E1"
+        },
+        "SLICE_X103Y239/E2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E2"
+        },
+        "SLICE_X103Y239/E3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E3"
+        },
+        "SLICE_X103Y239/E4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E4"
+        },
+        "SLICE_X103Y239/E5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E5"
+        },
+        "SLICE_X103Y239/E6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E6"
+        },
+        "SLICE_X103Y239/EMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_EMUX"
+        },
+        "SLICE_X103Y239/EQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_EQ"
+        },
+        "SLICE_X103Y239/EQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_EQ2"
+        },
+        "SLICE_X103Y239/EX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_EX"
+        },
+        "SLICE_X103Y239/E_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_E_I"
+        },
+        "SLICE_X103Y239/E_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_E_O"
+        },
+        "SLICE_X103Y239/F1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F1"
+        },
+        "SLICE_X103Y239/F2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F2"
+        },
+        "SLICE_X103Y239/F3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F3"
+        },
+        "SLICE_X103Y239/F4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F4"
+        },
+        "SLICE_X103Y239/F5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F5"
+        },
+        "SLICE_X103Y239/F6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F6"
+        },
+        "SLICE_X103Y239/FMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_FMUX"
+        },
+        "SLICE_X103Y239/FQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_FQ"
+        },
+        "SLICE_X103Y239/FQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_FQ2"
+        },
+        "SLICE_X103Y239/FX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_FX"
+        },
+        "SLICE_X103Y239/F_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_F_I"
+        },
+        "SLICE_X103Y239/F_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_F_O"
+        },
+        "SLICE_X103Y239/G1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G1"
+        },
+        "SLICE_X103Y239/G2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G2"
+        },
+        "SLICE_X103Y239/G3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G3"
+        },
+        "SLICE_X103Y239/G4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G4"
+        },
+        "SLICE_X103Y239/G5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G5"
+        },
+        "SLICE_X103Y239/G6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G6"
+        },
+        "SLICE_X103Y239/GMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_GMUX"
+        },
+        "SLICE_X103Y239/GQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_GQ"
+        },
+        "SLICE_X103Y239/GQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_GQ2"
+        },
+        "SLICE_X103Y239/GX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_GX"
+        },
+        "SLICE_X103Y239/G_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_G_I"
+        },
+        "SLICE_X103Y239/G_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_G_O"
+        },
+        "SLICE_X103Y239/H1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H1"
+        },
+        "SLICE_X103Y239/H2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H2"
+        },
+        "SLICE_X103Y239/H3": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H3"
+        },
+        "SLICE_X103Y239/H4": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H4"
+        },
+        "SLICE_X103Y239/H5": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H5"
+        },
+        "SLICE_X103Y239/H6": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H6"
+        },
+        "SLICE_X103Y239/HMUX": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_HMUX"
+        },
+        "SLICE_X103Y239/HQ": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_HQ"
+        },
+        "SLICE_X103Y239/HQ2": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_HQ2"
+        },
+        "SLICE_X103Y239/HX": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_HX"
+        },
+        "SLICE_X103Y239/H_I": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_H_I"
+        },
+        "SLICE_X103Y239/H_O": {
+          "direction": "OUT",
+          "wire": "CLE_CLE_M_SITE_0_H_O"
+        },
+        "SLICE_X103Y239/LCLK": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_LCLK"
+        },
+        "SLICE_X103Y239/SRST1": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_SRST1"
+        },
+        "SLICE_X103Y239/SRST2": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_SRST2"
+        },
+        "SLICE_X103Y239/WCKEN": {
+          "direction": "IN",
+          "wire": "CLE_CLE_M_SITE_0_WCKEN"
+        }
+      },
+      "type": "SLICEM"
+    }
+  ],
+  "tile_type": "CLEM_R",
+  "wires": {
+    "CLE_CLE_M_SITE_0_A1": null,
+    "CLE_CLE_M_SITE_0_A2": null,
+    "CLE_CLE_M_SITE_0_A3": null,
+    "CLE_CLE_M_SITE_0_A4": null,
+    "CLE_CLE_M_SITE_0_A5": null,
+    "CLE_CLE_M_SITE_0_A6": null,
+    "CLE_CLE_M_SITE_0_AMUX": null,
+    "CLE_CLE_M_SITE_0_AQ": null,
+    "CLE_CLE_M_SITE_0_AQ2": null,
+    "CLE_CLE_M_SITE_0_AX": null,
+    "CLE_CLE_M_SITE_0_A_I": null,
+    "CLE_CLE_M_SITE_0_A_O": null,
+    "CLE_CLE_M_SITE_0_B1": null,
+    "CLE_CLE_M_SITE_0_B2": null,
+    "CLE_CLE_M_SITE_0_B3": null,
+    "CLE_CLE_M_SITE_0_B4": null,
+    "CLE_CLE_M_SITE_0_B5": null,
+    "CLE_CLE_M_SITE_0_B6": null,
+    "CLE_CLE_M_SITE_0_BMUX": null,
+    "CLE_CLE_M_SITE_0_BQ": null,
+    "CLE_CLE_M_SITE_0_BQ2": null,
+    "CLE_CLE_M_SITE_0_BX": null,
+    "CLE_CLE_M_SITE_0_B_I": null,
+    "CLE_CLE_M_SITE_0_B_O": null,
+    "CLE_CLE_M_SITE_0_C1": null,
+    "CLE_CLE_M_SITE_0_C2": null,
+    "CLE_CLE_M_SITE_0_C3": null,
+    "CLE_CLE_M_SITE_0_C4": null,
+    "CLE_CLE_M_SITE_0_C5": null,
+    "CLE_CLE_M_SITE_0_C6": null,
+    "CLE_CLE_M_SITE_0_CIN": null,
+    "CLE_CLE_M_SITE_0_CIN_PIN": null,
+    "CLE_CLE_M_SITE_0_CKEN1": null,
+    "CLE_CLE_M_SITE_0_CKEN2": null,
+    "CLE_CLE_M_SITE_0_CKEN3": null,
+    "CLE_CLE_M_SITE_0_CKEN4": null,
+    "CLE_CLE_M_SITE_0_CLK1": null,
+    "CLE_CLE_M_SITE_0_CLK2": null,
+    "CLE_CLE_M_SITE_0_CMUX": null,
+    "CLE_CLE_M_SITE_0_COUT": null,
+    "CLE_CLE_M_SITE_0_CQ": null,
+    "CLE_CLE_M_SITE_0_CQ2": null,
+    "CLE_CLE_M_SITE_0_CX": null,
+    "CLE_CLE_M_SITE_0_C_I": null,
+    "CLE_CLE_M_SITE_0_C_O": null,
+    "CLE_CLE_M_SITE_0_D1": null,
+    "CLE_CLE_M_SITE_0_D2": null,
+    "CLE_CLE_M_SITE_0_D3": null,
+    "CLE_CLE_M_SITE_0_D4": null,
+    "CLE_CLE_M_SITE_0_D5": null,
+    "CLE_CLE_M_SITE_0_D6": null,
+    "CLE_CLE_M_SITE_0_DMUX": null,
+    "CLE_CLE_M_SITE_0_DQ": null,
+    "CLE_CLE_M_SITE_0_DQ2": null,
+    "CLE_CLE_M_SITE_0_DX": null,
+    "CLE_CLE_M_SITE_0_D_I": null,
+    "CLE_CLE_M_SITE_0_D_O": null,
+    "CLE_CLE_M_SITE_0_E1": null,
+    "CLE_CLE_M_SITE_0_E2": null,
+    "CLE_CLE_M_SITE_0_E3": null,
+    "CLE_CLE_M_SITE_0_E4": null,
+    "CLE_CLE_M_SITE_0_E5": null,
+    "CLE_CLE_M_SITE_0_E6": null,
+    "CLE_CLE_M_SITE_0_EMUX": null,
+    "CLE_CLE_M_SITE_0_EQ": null,
+    "CLE_CLE_M_SITE_0_EQ2": null,
+    "CLE_CLE_M_SITE_0_EX": null,
+    "CLE_CLE_M_SITE_0_E_I": null,
+    "CLE_CLE_M_SITE_0_E_O": null,
+    "CLE_CLE_M_SITE_0_F1": null,
+    "CLE_CLE_M_SITE_0_F2": null,
+    "CLE_CLE_M_SITE_0_F3": null,
+    "CLE_CLE_M_SITE_0_F4": null,
+    "CLE_CLE_M_SITE_0_F5": null,
+    "CLE_CLE_M_SITE_0_F6": null,
+    "CLE_CLE_M_SITE_0_FMUX": null,
+    "CLE_CLE_M_SITE_0_FQ": null,
+    "CLE_CLE_M_SITE_0_FQ2": null,
+    "CLE_CLE_M_SITE_0_FX": null,
+    "CLE_CLE_M_SITE_0_F_I": null,
+    "CLE_CLE_M_SITE_0_F_O": null,
+    "CLE_CLE_M_SITE_0_G1": null,
+    "CLE_CLE_M_SITE_0_G2": null,
+    "CLE_CLE_M_SITE_0_G3": null,
+    "CLE_CLE_M_SITE_0_G4": null,
+    "CLE_CLE_M_SITE_0_G5": null,
+    "CLE_CLE_M_SITE_0_G6": null,
+    "CLE_CLE_M_SITE_0_GMUX": null,
+    "CLE_CLE_M_SITE_0_GQ": null,
+    "CLE_CLE_M_SITE_0_GQ2": null,
+    "CLE_CLE_M_SITE_0_GX": null,
+    "CLE_CLE_M_SITE_0_G_I": null,
+    "CLE_CLE_M_SITE_0_G_O": null,
+    "CLE_CLE_M_SITE_0_H1": null,
+    "CLE_CLE_M_SITE_0_H2": null,
+    "CLE_CLE_M_SITE_0_H3": null,
+    "CLE_CLE_M_SITE_0_H4": null,
+    "CLE_CLE_M_SITE_0_H5": null,
+    "CLE_CLE_M_SITE_0_H6": null,
+    "CLE_CLE_M_SITE_0_HMUX": null,
+    "CLE_CLE_M_SITE_0_HQ": null,
+    "CLE_CLE_M_SITE_0_HQ2": null,
+    "CLE_CLE_M_SITE_0_HX": null,
+    "CLE_CLE_M_SITE_0_H_I": null,
+    "CLE_CLE_M_SITE_0_H_O": null,
+    "CLE_CLE_M_SITE_0_LCLK": null,
+    "CLE_CLE_M_SITE_0_SRST1": null,
+    "CLE_CLE_M_SITE_0_SRST2": null,
+    "CLE_CLE_M_SITE_0_WCKEN": null,
+    "CLK_VDISTR_FT0": null,
+    "CLK_VROUTE_FT0": null,
+    "EASTBUSIN_FT0_0": null,
+    "EASTBUSIN_FT0_1": null,
+    "EASTBUSIN_FT0_10": null,
+    "EASTBUSIN_FT0_100": null,
+    "EASTBUSIN_FT0_101": null,
+    "EASTBUSIN_FT0_102": null,
+    "EASTBUSIN_FT0_103": null,
+    "EASTBUSIN_FT0_11": null,
+    "EASTBUSIN_FT0_12": null,
+    "EASTBUSIN_FT0_13": null,
+    "EASTBUSIN_FT0_14": null,
+    "EASTBUSIN_FT0_15": null,
+    "EASTBUSIN_FT0_16": null,
+    "EASTBUSIN_FT0_17": null,
+    "EASTBUSIN_FT0_18": null,
+    "EASTBUSIN_FT0_19": null,
+    "EASTBUSIN_FT0_2": null,
+    "EASTBUSIN_FT0_20": null,
+    "EASTBUSIN_FT0_21": null,
+    "EASTBUSIN_FT0_22": null,
+    "EASTBUSIN_FT0_23": null,
+    "EASTBUSIN_FT0_24": null,
+    "EASTBUSIN_FT0_25": null,
+    "EASTBUSIN_FT0_26": null,
+    "EASTBUSIN_FT0_27": null,
+    "EASTBUSIN_FT0_28": null,
+    "EASTBUSIN_FT0_29": null,
+    "EASTBUSIN_FT0_3": null,
+    "EASTBUSIN_FT0_30": null,
+    "EASTBUSIN_FT0_31": null,
+    "EASTBUSIN_FT0_32": null,
+    "EASTBUSIN_FT0_33": null,
+    "EASTBUSIN_FT0_34": null,
+    "EASTBUSIN_FT0_35": null,
+    "EASTBUSIN_FT0_36": null,
+    "EASTBUSIN_FT0_37": null,
+    "EASTBUSIN_FT0_38": null,
+    "EASTBUSIN_FT0_39": null,
+    "EASTBUSIN_FT0_4": null,
+    "EASTBUSIN_FT0_40": null,
+    "EASTBUSIN_FT0_41": null,
+    "EASTBUSIN_FT0_42": null,
+    "EASTBUSIN_FT0_43": null,
+    "EASTBUSIN_FT0_44": null,
+    "EASTBUSIN_FT0_45": null,
+    "EASTBUSIN_FT0_46": null,
+    "EASTBUSIN_FT0_47": null,
+    "EASTBUSIN_FT0_48": null,
+    "EASTBUSIN_FT0_49": null,
+    "EASTBUSIN_FT0_5": null,
+    "EASTBUSIN_FT0_50": null,
+    "EASTBUSIN_FT0_51": null,
+    "EASTBUSIN_FT0_52": null,
+    "EASTBUSIN_FT0_53": null,
+    "EASTBUSIN_FT0_54": null,
+    "EASTBUSIN_FT0_55": null,
+    "EASTBUSIN_FT0_56": null,
+    "EASTBUSIN_FT0_57": null,
+    "EASTBUSIN_FT0_58": null,
+    "EASTBUSIN_FT0_59": null,
+    "EASTBUSIN_FT0_6": null,
+    "EASTBUSIN_FT0_60": null,
+    "EASTBUSIN_FT0_61": null,
+    "EASTBUSIN_FT0_62": null,
+    "EASTBUSIN_FT0_63": null,
+    "EASTBUSIN_FT0_64": null,
+    "EASTBUSIN_FT0_65": null,
+    "EASTBUSIN_FT0_66": null,
+    "EASTBUSIN_FT0_67": null,
+    "EASTBUSIN_FT0_68": null,
+    "EASTBUSIN_FT0_69": null,
+    "EASTBUSIN_FT0_7": null,
+    "EASTBUSIN_FT0_70": null,
+    "EASTBUSIN_FT0_71": null,
+    "EASTBUSIN_FT0_72": null,
+    "EASTBUSIN_FT0_73": null,
+    "EASTBUSIN_FT0_74": null,
+    "EASTBUSIN_FT0_75": null,
+    "EASTBUSIN_FT0_76": null,
+    "EASTBUSIN_FT0_77": null,
+    "EASTBUSIN_FT0_78": null,
+    "EASTBUSIN_FT0_79": null,
+    "EASTBUSIN_FT0_8": null,
+    "EASTBUSIN_FT0_80": null,
+    "EASTBUSIN_FT0_81": null,
+    "EASTBUSIN_FT0_82": null,
+    "EASTBUSIN_FT0_83": null,
+    "EASTBUSIN_FT0_84": null,
+    "EASTBUSIN_FT0_85": null,
+    "EASTBUSIN_FT0_86": null,
+    "EASTBUSIN_FT0_87": null,
+    "EASTBUSIN_FT0_88": null,
+    "EASTBUSIN_FT0_89": null,
+    "EASTBUSIN_FT0_9": null,
+    "EASTBUSIN_FT0_90": null,
+    "EASTBUSIN_FT0_91": null,
+    "EASTBUSIN_FT0_92": null,
+    "EASTBUSIN_FT0_93": null,
+    "EASTBUSIN_FT0_94": null,
+    "EASTBUSIN_FT0_95": null,
+    "EASTBUSIN_FT0_96": null,
+    "EASTBUSIN_FT0_97": null,
+    "EASTBUSIN_FT0_98": null,
+    "EASTBUSIN_FT0_99": null,
+    "EASTBUSOUT_FT1_0": null,
+    "EASTBUSOUT_FT1_1": null,
+    "EASTBUSOUT_FT1_10": null,
+    "EASTBUSOUT_FT1_100": null,
+    "EASTBUSOUT_FT1_101": null,
+    "EASTBUSOUT_FT1_102": null,
+    "EASTBUSOUT_FT1_103": null,
+    "EASTBUSOUT_FT1_11": null,
+    "EASTBUSOUT_FT1_12": null,
+    "EASTBUSOUT_FT1_13": null,
+    "EASTBUSOUT_FT1_14": null,
+    "EASTBUSOUT_FT1_15": null,
+    "EASTBUSOUT_FT1_16": null,
+    "EASTBUSOUT_FT1_17": null,
+    "EASTBUSOUT_FT1_18": null,
+    "EASTBUSOUT_FT1_19": null,
+    "EASTBUSOUT_FT1_2": null,
+    "EASTBUSOUT_FT1_20": null,
+    "EASTBUSOUT_FT1_21": null,
+    "EASTBUSOUT_FT1_22": null,
+    "EASTBUSOUT_FT1_23": null,
+    "EASTBUSOUT_FT1_24": null,
+    "EASTBUSOUT_FT1_25": null,
+    "EASTBUSOUT_FT1_26": null,
+    "EASTBUSOUT_FT1_27": null,
+    "EASTBUSOUT_FT1_28": null,
+    "EASTBUSOUT_FT1_29": null,
+    "EASTBUSOUT_FT1_3": null,
+    "EASTBUSOUT_FT1_30": null,
+    "EASTBUSOUT_FT1_31": null,
+    "EASTBUSOUT_FT1_32": null,
+    "EASTBUSOUT_FT1_33": null,
+    "EASTBUSOUT_FT1_34": null,
+    "EASTBUSOUT_FT1_35": null,
+    "EASTBUSOUT_FT1_36": null,
+    "EASTBUSOUT_FT1_37": null,
+    "EASTBUSOUT_FT1_38": null,
+    "EASTBUSOUT_FT1_39": null,
+    "EASTBUSOUT_FT1_4": null,
+    "EASTBUSOUT_FT1_40": null,
+    "EASTBUSOUT_FT1_41": null,
+    "EASTBUSOUT_FT1_42": null,
+    "EASTBUSOUT_FT1_43": null,
+    "EASTBUSOUT_FT1_44": null,
+    "EASTBUSOUT_FT1_45": null,
+    "EASTBUSOUT_FT1_46": null,
+    "EASTBUSOUT_FT1_47": null,
+    "EASTBUSOUT_FT1_48": null,
+    "EASTBUSOUT_FT1_49": null,
+    "EASTBUSOUT_FT1_5": null,
+    "EASTBUSOUT_FT1_50": null,
+    "EASTBUSOUT_FT1_51": null,
+    "EASTBUSOUT_FT1_52": null,
+    "EASTBUSOUT_FT1_53": null,
+    "EASTBUSOUT_FT1_54": null,
+    "EASTBUSOUT_FT1_55": null,
+    "EASTBUSOUT_FT1_56": null,
+    "EASTBUSOUT_FT1_57": null,
+    "EASTBUSOUT_FT1_58": null,
+    "EASTBUSOUT_FT1_59": null,
+    "EASTBUSOUT_FT1_6": null,
+    "EASTBUSOUT_FT1_60": null,
+    "EASTBUSOUT_FT1_61": null,
+    "EASTBUSOUT_FT1_62": null,
+    "EASTBUSOUT_FT1_63": null,
+    "EASTBUSOUT_FT1_64": null,
+    "EASTBUSOUT_FT1_65": null,
+    "EASTBUSOUT_FT1_66": null,
+    "EASTBUSOUT_FT1_67": null,
+    "EASTBUSOUT_FT1_68": null,
+    "EASTBUSOUT_FT1_69": null,
+    "EASTBUSOUT_FT1_7": null,
+    "EASTBUSOUT_FT1_70": null,
+    "EASTBUSOUT_FT1_71": null,
+    "EASTBUSOUT_FT1_72": null,
+    "EASTBUSOUT_FT1_73": null,
+    "EASTBUSOUT_FT1_74": null,
+    "EASTBUSOUT_FT1_75": null,
+    "EASTBUSOUT_FT1_76": null,
+    "EASTBUSOUT_FT1_77": null,
+    "EASTBUSOUT_FT1_78": null,
+    "EASTBUSOUT_FT1_79": null,
+    "EASTBUSOUT_FT1_8": null,
+    "EASTBUSOUT_FT1_80": null,
+    "EASTBUSOUT_FT1_81": null,
+    "EASTBUSOUT_FT1_82": null,
+    "EASTBUSOUT_FT1_83": null,
+    "EASTBUSOUT_FT1_84": null,
+    "EASTBUSOUT_FT1_85": null,
+    "EASTBUSOUT_FT1_86": null,
+    "EASTBUSOUT_FT1_87": null,
+    "EASTBUSOUT_FT1_88": null,
+    "EASTBUSOUT_FT1_89": null,
+    "EASTBUSOUT_FT1_9": null,
+    "EASTBUSOUT_FT1_90": null,
+    "EASTBUSOUT_FT1_91": null,
+    "EASTBUSOUT_FT1_92": null,
+    "EASTBUSOUT_FT1_93": null,
+    "EASTBUSOUT_FT1_94": null,
+    "EASTBUSOUT_FT1_95": null,
+    "EASTBUSOUT_FT1_96": null,
+    "EASTBUSOUT_FT1_97": null,
+    "EASTBUSOUT_FT1_98": null,
+    "EASTBUSOUT_FT1_99": null,
+    "IO_TO_CTR_FT0_0": null,
+    "IO_TO_CTR_FT0_1": null,
+    "IO_TO_CTR_FT0_2": null,
+    "IO_TO_CTR_FT0_3": null
+  }
+}

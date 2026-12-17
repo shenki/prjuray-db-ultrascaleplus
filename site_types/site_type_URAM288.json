@@ -1,0 +1,3394 @@
+{
+  "alternate_types": [],
+  "bels": {
+    "URAM_288K_INST": {
+      "is_routing": "0",
+      "type": "BEL_URAM288"
+    },
+    "URAM_OPTINV_INST_CLK": {
+      "is_routing": "1",
+      "type": "URAM_CLK_OPTINV"
+    },
+    "URAM_OPTINV_INST_EN_A": {
+      "is_routing": "1",
+      "type": "URAM_OPTINV"
+    },
+    "URAM_OPTINV_INST_EN_B": {
+      "is_routing": "1",
+      "type": "URAM_OPTINV"
+    },
+    "URAM_OPTINV_INST_RDB_WR_A": {
+      "is_routing": "1",
+      "type": "URAM_OPTINV"
+    },
+    "URAM_OPTINV_INST_RDB_WR_B": {
+      "is_routing": "1",
+      "type": "URAM_OPTINV"
+    },
+    "URAM_OPTINV_INST_RST_A": {
+      "is_routing": "1",
+      "type": "URAM_OPTINV"
+    },
+    "URAM_OPTINV_INST_RST_B": {
+      "is_routing": "1",
+      "type": "URAM_OPTINV"
+    }
+  },
+  "site_pins": {
+    "ADDR_A0": {
+      "direction": "IN"
+    },
+    "ADDR_A1": {
+      "direction": "IN"
+    },
+    "ADDR_A10": {
+      "direction": "IN"
+    },
+    "ADDR_A11": {
+      "direction": "IN"
+    },
+    "ADDR_A12": {
+      "direction": "IN"
+    },
+    "ADDR_A13": {
+      "direction": "IN"
+    },
+    "ADDR_A14": {
+      "direction": "IN"
+    },
+    "ADDR_A15": {
+      "direction": "IN"
+    },
+    "ADDR_A16": {
+      "direction": "IN"
+    },
+    "ADDR_A17": {
+      "direction": "IN"
+    },
+    "ADDR_A18": {
+      "direction": "IN"
+    },
+    "ADDR_A19": {
+      "direction": "IN"
+    },
+    "ADDR_A2": {
+      "direction": "IN"
+    },
+    "ADDR_A20": {
+      "direction": "IN"
+    },
+    "ADDR_A21": {
+      "direction": "IN"
+    },
+    "ADDR_A22": {
+      "direction": "IN"
+    },
+    "ADDR_A3": {
+      "direction": "IN"
+    },
+    "ADDR_A4": {
+      "direction": "IN"
+    },
+    "ADDR_A5": {
+      "direction": "IN"
+    },
+    "ADDR_A6": {
+      "direction": "IN"
+    },
+    "ADDR_A7": {
+      "direction": "IN"
+    },
+    "ADDR_A8": {
+      "direction": "IN"
+    },
+    "ADDR_A9": {
+      "direction": "IN"
+    },
+    "ADDR_B0": {
+      "direction": "IN"
+    },
+    "ADDR_B1": {
+      "direction": "IN"
+    },
+    "ADDR_B10": {
+      "direction": "IN"
+    },
+    "ADDR_B11": {
+      "direction": "IN"
+    },
+    "ADDR_B12": {
+      "direction": "IN"
+    },
+    "ADDR_B13": {
+      "direction": "IN"
+    },
+    "ADDR_B14": {
+      "direction": "IN"
+    },
+    "ADDR_B15": {
+      "direction": "IN"
+    },
+    "ADDR_B16": {
+      "direction": "IN"
+    },
+    "ADDR_B17": {
+      "direction": "IN"
+    },
+    "ADDR_B18": {
+      "direction": "IN"
+    },
+    "ADDR_B19": {
+      "direction": "IN"
+    },
+    "ADDR_B2": {
+      "direction": "IN"
+    },
+    "ADDR_B20": {
+      "direction": "IN"
+    },
+    "ADDR_B21": {
+      "direction": "IN"
+    },
+    "ADDR_B22": {
+      "direction": "IN"
+    },
+    "ADDR_B3": {
+      "direction": "IN"
+    },
+    "ADDR_B4": {
+      "direction": "IN"
+    },
+    "ADDR_B5": {
+      "direction": "IN"
+    },
+    "ADDR_B6": {
+      "direction": "IN"
+    },
+    "ADDR_B7": {
+      "direction": "IN"
+    },
+    "ADDR_B8": {
+      "direction": "IN"
+    },
+    "ADDR_B9": {
+      "direction": "IN"
+    },
+    "BWE_A0": {
+      "direction": "IN"
+    },
+    "BWE_A1": {
+      "direction": "IN"
+    },
+    "BWE_A2": {
+      "direction": "IN"
+    },
+    "BWE_A3": {
+      "direction": "IN"
+    },
+    "BWE_A4": {
+      "direction": "IN"
+    },
+    "BWE_A5": {
+      "direction": "IN"
+    },
+    "BWE_A6": {
+      "direction": "IN"
+    },
+    "BWE_A7": {
+      "direction": "IN"
+    },
+    "BWE_A8": {
+      "direction": "IN"
+    },
+    "BWE_B0": {
+      "direction": "IN"
+    },
+    "BWE_B1": {
+      "direction": "IN"
+    },
+    "BWE_B2": {
+      "direction": "IN"
+    },
+    "BWE_B3": {
+      "direction": "IN"
+    },
+    "BWE_B4": {
+      "direction": "IN"
+    },
+    "BWE_B5": {
+      "direction": "IN"
+    },
+    "BWE_B6": {
+      "direction": "IN"
+    },
+    "BWE_B7": {
+      "direction": "IN"
+    },
+    "BWE_B8": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A0": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A1": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A10": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A11": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A12": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A13": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A14": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A15": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A16": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A17": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A18": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A19": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A2": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A20": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A21": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A22": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A3": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A4": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A5": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A6": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A7": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A8": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_A9": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B0": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B1": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B10": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B11": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B12": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B13": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B14": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B15": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B16": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B17": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B18": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B19": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B2": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B20": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B21": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B22": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B3": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B4": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B5": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B6": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B7": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B8": {
+      "direction": "IN"
+    },
+    "CAS_IN_ADDR_B9": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_A0": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_A1": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_A2": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_A3": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_A4": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_A5": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_A6": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_A7": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_A8": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_B0": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_B1": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_B2": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_B3": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_B4": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_B5": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_B6": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_B7": {
+      "direction": "IN"
+    },
+    "CAS_IN_BWE_B8": {
+      "direction": "IN"
+    },
+    "CAS_IN_DBITERR_A": {
+      "direction": "IN"
+    },
+    "CAS_IN_DBITERR_B": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A0": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A1": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A10": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A11": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A12": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A13": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A14": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A15": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A16": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A17": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A18": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A19": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A2": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A20": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A21": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A22": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A23": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A24": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A25": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A26": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A27": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A28": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A29": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A3": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A30": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A31": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A32": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A33": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A34": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A35": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A36": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A37": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A38": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A39": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A4": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A40": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A41": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A42": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A43": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A44": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A45": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A46": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A47": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A48": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A49": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A5": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A50": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A51": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A52": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A53": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A54": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A55": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A56": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A57": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A58": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A59": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A6": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A60": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A61": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A62": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A63": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A64": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A65": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A66": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A67": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A68": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A69": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A7": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A70": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A71": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A8": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_A9": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B0": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B1": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B10": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B11": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B12": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B13": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B14": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B15": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B16": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B17": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B18": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B19": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B2": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B20": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B21": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B22": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B23": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B24": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B25": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B26": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B27": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B28": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B29": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B3": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B30": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B31": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B32": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B33": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B34": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B35": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B36": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B37": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B38": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B39": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B4": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B40": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B41": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B42": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B43": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B44": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B45": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B46": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B47": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B48": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B49": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B5": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B50": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B51": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B52": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B53": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B54": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B55": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B56": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B57": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B58": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B59": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B6": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B60": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B61": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B62": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B63": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B64": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B65": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B66": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B67": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B68": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B69": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B7": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B70": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B71": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B8": {
+      "direction": "IN"
+    },
+    "CAS_IN_DIN_B9": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A0": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A1": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A10": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A11": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A12": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A13": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A14": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A15": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A16": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A17": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A18": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A19": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A2": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A20": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A21": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A22": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A23": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A24": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A25": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A26": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A27": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A28": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A29": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A3": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A30": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A31": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A32": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A33": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A34": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A35": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A36": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A37": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A38": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A39": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A4": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A40": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A41": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A42": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A43": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A44": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A45": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A46": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A47": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A48": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A49": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A5": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A50": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A51": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A52": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A53": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A54": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A55": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A56": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A57": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A58": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A59": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A6": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A60": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A61": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A62": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A63": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A64": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A65": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A66": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A67": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A68": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A69": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A7": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A70": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A71": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A8": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_A9": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B0": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B1": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B10": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B11": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B12": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B13": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B14": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B15": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B16": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B17": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B18": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B19": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B2": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B20": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B21": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B22": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B23": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B24": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B25": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B26": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B27": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B28": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B29": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B3": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B30": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B31": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B32": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B33": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B34": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B35": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B36": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B37": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B38": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B39": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B4": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B40": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B41": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B42": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B43": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B44": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B45": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B46": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B47": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B48": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B49": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B5": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B50": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B51": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B52": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B53": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B54": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B55": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B56": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B57": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B58": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B59": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B6": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B60": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B61": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B62": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B63": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B64": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B65": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B66": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B67": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B68": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B69": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B7": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B70": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B71": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B8": {
+      "direction": "IN"
+    },
+    "CAS_IN_DOUT_B9": {
+      "direction": "IN"
+    },
+    "CAS_IN_EN_A": {
+      "direction": "IN"
+    },
+    "CAS_IN_EN_B": {
+      "direction": "IN"
+    },
+    "CAS_IN_RDACCESS_A": {
+      "direction": "IN"
+    },
+    "CAS_IN_RDACCESS_B": {
+      "direction": "IN"
+    },
+    "CAS_IN_RDB_WR_A": {
+      "direction": "IN"
+    },
+    "CAS_IN_RDB_WR_B": {
+      "direction": "IN"
+    },
+    "CAS_IN_SBITERR_A": {
+      "direction": "IN"
+    },
+    "CAS_IN_SBITERR_B": {
+      "direction": "IN"
+    },
+    "CAS_OUT_ADDR_A0": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A1": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A10": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A11": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A12": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A13": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A14": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A15": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A16": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A17": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A18": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A19": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A2": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A20": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A21": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A22": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A3": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A4": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A5": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A6": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A7": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A8": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_A9": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B0": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B1": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B10": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B11": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B12": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B13": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B14": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B15": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B16": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B17": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B18": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B19": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B2": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B20": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B21": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B22": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B3": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B4": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B5": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B6": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B7": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B8": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_ADDR_B9": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_A0": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_A1": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_A2": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_A3": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_A4": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_A5": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_A6": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_A7": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_A8": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_B0": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_B1": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_B2": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_B3": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_B4": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_B5": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_B6": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_B7": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_BWE_B8": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DBITERR_A": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DBITERR_B": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A0": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A1": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A10": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A11": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A12": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A13": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A14": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A15": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A16": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A17": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A18": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A19": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A2": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A20": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A21": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A22": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A23": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A24": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A25": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A26": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A27": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A28": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A29": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A3": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A30": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A31": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A32": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A33": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A34": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A35": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A36": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A37": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A38": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A39": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A4": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A40": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A41": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A42": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A43": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A44": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A45": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A46": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A47": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A48": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A49": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A5": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A50": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A51": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A52": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A53": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A54": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A55": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A56": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A57": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A58": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A59": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A6": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A60": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A61": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A62": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A63": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A64": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A65": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A66": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A67": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A68": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A69": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A7": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A70": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A71": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A8": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_A9": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B0": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B1": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B10": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B11": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B12": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B13": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B14": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B15": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B16": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B17": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B18": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B19": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B2": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B20": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B21": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B22": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B23": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B24": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B25": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B26": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B27": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B28": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B29": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B3": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B30": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B31": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B32": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B33": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B34": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B35": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B36": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B37": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B38": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B39": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B4": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B40": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B41": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B42": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B43": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B44": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B45": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B46": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B47": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B48": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B49": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B5": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B50": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B51": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B52": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B53": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B54": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B55": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B56": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B57": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B58": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B59": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B6": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B60": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B61": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B62": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B63": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B64": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B65": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B66": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B67": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B68": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B69": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B7": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B70": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B71": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B8": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DIN_B9": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A0": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A1": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A10": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A11": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A12": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A13": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A14": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A15": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A16": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A17": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A18": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A19": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A2": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A20": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A21": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A22": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A23": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A24": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A25": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A26": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A27": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A28": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A29": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A3": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A30": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A31": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A32": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A33": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A34": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A35": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A36": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A37": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A38": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A39": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A4": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A40": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A41": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A42": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A43": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A44": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A45": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A46": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A47": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A48": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A49": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A5": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A50": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A51": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A52": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A53": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A54": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A55": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A56": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A57": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A58": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A59": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A6": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A60": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A61": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A62": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A63": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A64": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A65": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A66": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A67": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A68": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A69": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A7": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A70": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A71": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A8": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_A9": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B0": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B1": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B10": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B11": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B12": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B13": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B14": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B15": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B16": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B17": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B18": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B19": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B2": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B20": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B21": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B22": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B23": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B24": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B25": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B26": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B27": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B28": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B29": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B3": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B30": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B31": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B32": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B33": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B34": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B35": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B36": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B37": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B38": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B39": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B4": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B40": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B41": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B42": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B43": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B44": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B45": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B46": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B47": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B48": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B49": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B5": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B50": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B51": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B52": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B53": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B54": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B55": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B56": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B57": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B58": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B59": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B6": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B60": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B61": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B62": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B63": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B64": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B65": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B66": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B67": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B68": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B69": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B7": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B70": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B71": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B8": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_DOUT_B9": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_EN_A": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_EN_B": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_RDACCESS_A": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_RDACCESS_B": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_RDB_WR_A": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_RDB_WR_B": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_SBITERR_A": {
+      "direction": "OUT"
+    },
+    "CAS_OUT_SBITERR_B": {
+      "direction": "OUT"
+    },
+    "CLK": {
+      "direction": "IN"
+    },
+    "DBITERR_A": {
+      "direction": "OUT"
+    },
+    "DBITERR_B": {
+      "direction": "OUT"
+    },
+    "DEEPSLEEP": {
+      "direction": "IN"
+    },
+    "DIN_A0": {
+      "direction": "IN"
+    },
+    "DIN_A1": {
+      "direction": "IN"
+    },
+    "DIN_A10": {
+      "direction": "IN"
+    },
+    "DIN_A11": {
+      "direction": "IN"
+    },
+    "DIN_A12": {
+      "direction": "IN"
+    },
+    "DIN_A13": {
+      "direction": "IN"
+    },
+    "DIN_A14": {
+      "direction": "IN"
+    },
+    "DIN_A15": {
+      "direction": "IN"
+    },
+    "DIN_A16": {
+      "direction": "IN"
+    },
+    "DIN_A17": {
+      "direction": "IN"
+    },
+    "DIN_A18": {
+      "direction": "IN"
+    },
+    "DIN_A19": {
+      "direction": "IN"
+    },
+    "DIN_A2": {
+      "direction": "IN"
+    },
+    "DIN_A20": {
+      "direction": "IN"
+    },
+    "DIN_A21": {
+      "direction": "IN"
+    },
+    "DIN_A22": {
+      "direction": "IN"
+    },
+    "DIN_A23": {
+      "direction": "IN"
+    },
+    "DIN_A24": {
+      "direction": "IN"
+    },
+    "DIN_A25": {
+      "direction": "IN"
+    },
+    "DIN_A26": {
+      "direction": "IN"
+    },
+    "DIN_A27": {
+      "direction": "IN"
+    },
+    "DIN_A28": {
+      "direction": "IN"
+    },
+    "DIN_A29": {
+      "direction": "IN"
+    },
+    "DIN_A3": {
+      "direction": "IN"
+    },
+    "DIN_A30": {
+      "direction": "IN"
+    },
+    "DIN_A31": {
+      "direction": "IN"
+    },
+    "DIN_A32": {
+      "direction": "IN"
+    },
+    "DIN_A33": {
+      "direction": "IN"
+    },
+    "DIN_A34": {
+      "direction": "IN"
+    },
+    "DIN_A35": {
+      "direction": "IN"
+    },
+    "DIN_A36": {
+      "direction": "IN"
+    },
+    "DIN_A37": {
+      "direction": "IN"
+    },
+    "DIN_A38": {
+      "direction": "IN"
+    },
+    "DIN_A39": {
+      "direction": "IN"
+    },
+    "DIN_A4": {
+      "direction": "IN"
+    },
+    "DIN_A40": {
+      "direction": "IN"
+    },
+    "DIN_A41": {
+      "direction": "IN"
+    },
+    "DIN_A42": {
+      "direction": "IN"
+    },
+    "DIN_A43": {
+      "direction": "IN"
+    },
+    "DIN_A44": {
+      "direction": "IN"
+    },
+    "DIN_A45": {
+      "direction": "IN"
+    },
+    "DIN_A46": {
+      "direction": "IN"
+    },
+    "DIN_A47": {
+      "direction": "IN"
+    },
+    "DIN_A48": {
+      "direction": "IN"
+    },
+    "DIN_A49": {
+      "direction": "IN"
+    },
+    "DIN_A5": {
+      "direction": "IN"
+    },
+    "DIN_A50": {
+      "direction": "IN"
+    },
+    "DIN_A51": {
+      "direction": "IN"
+    },
+    "DIN_A52": {
+      "direction": "IN"
+    },
+    "DIN_A53": {
+      "direction": "IN"
+    },
+    "DIN_A54": {
+      "direction": "IN"
+    },
+    "DIN_A55": {
+      "direction": "IN"
+    },
+    "DIN_A56": {
+      "direction": "IN"
+    },
+    "DIN_A57": {
+      "direction": "IN"
+    },
+    "DIN_A58": {
+      "direction": "IN"
+    },
+    "DIN_A59": {
+      "direction": "IN"
+    },
+    "DIN_A6": {
+      "direction": "IN"
+    },
+    "DIN_A60": {
+      "direction": "IN"
+    },
+    "DIN_A61": {
+      "direction": "IN"
+    },
+    "DIN_A62": {
+      "direction": "IN"
+    },
+    "DIN_A63": {
+      "direction": "IN"
+    },
+    "DIN_A64": {
+      "direction": "IN"
+    },
+    "DIN_A65": {
+      "direction": "IN"
+    },
+    "DIN_A66": {
+      "direction": "IN"
+    },
+    "DIN_A67": {
+      "direction": "IN"
+    },
+    "DIN_A68": {
+      "direction": "IN"
+    },
+    "DIN_A69": {
+      "direction": "IN"
+    },
+    "DIN_A7": {
+      "direction": "IN"
+    },
+    "DIN_A70": {
+      "direction": "IN"
+    },
+    "DIN_A71": {
+      "direction": "IN"
+    },
+    "DIN_A8": {
+      "direction": "IN"
+    },
+    "DIN_A9": {
+      "direction": "IN"
+    },
+    "DIN_B0": {
+      "direction": "IN"
+    },
+    "DIN_B1": {
+      "direction": "IN"
+    },
+    "DIN_B10": {
+      "direction": "IN"
+    },
+    "DIN_B11": {
+      "direction": "IN"
+    },
+    "DIN_B12": {
+      "direction": "IN"
+    },
+    "DIN_B13": {
+      "direction": "IN"
+    },
+    "DIN_B14": {
+      "direction": "IN"
+    },
+    "DIN_B15": {
+      "direction": "IN"
+    },
+    "DIN_B16": {
+      "direction": "IN"
+    },
+    "DIN_B17": {
+      "direction": "IN"
+    },
+    "DIN_B18": {
+      "direction": "IN"
+    },
+    "DIN_B19": {
+      "direction": "IN"
+    },
+    "DIN_B2": {
+      "direction": "IN"
+    },
+    "DIN_B20": {
+      "direction": "IN"
+    },
+    "DIN_B21": {
+      "direction": "IN"
+    },
+    "DIN_B22": {
+      "direction": "IN"
+    },
+    "DIN_B23": {
+      "direction": "IN"
+    },
+    "DIN_B24": {
+      "direction": "IN"
+    },
+    "DIN_B25": {
+      "direction": "IN"
+    },
+    "DIN_B26": {
+      "direction": "IN"
+    },
+    "DIN_B27": {
+      "direction": "IN"
+    },
+    "DIN_B28": {
+      "direction": "IN"
+    },
+    "DIN_B29": {
+      "direction": "IN"
+    },
+    "DIN_B3": {
+      "direction": "IN"
+    },
+    "DIN_B30": {
+      "direction": "IN"
+    },
+    "DIN_B31": {
+      "direction": "IN"
+    },
+    "DIN_B32": {
+      "direction": "IN"
+    },
+    "DIN_B33": {
+      "direction": "IN"
+    },
+    "DIN_B34": {
+      "direction": "IN"
+    },
+    "DIN_B35": {
+      "direction": "IN"
+    },
+    "DIN_B36": {
+      "direction": "IN"
+    },
+    "DIN_B37": {
+      "direction": "IN"
+    },
+    "DIN_B38": {
+      "direction": "IN"
+    },
+    "DIN_B39": {
+      "direction": "IN"
+    },
+    "DIN_B4": {
+      "direction": "IN"
+    },
+    "DIN_B40": {
+      "direction": "IN"
+    },
+    "DIN_B41": {
+      "direction": "IN"
+    },
+    "DIN_B42": {
+      "direction": "IN"
+    },
+    "DIN_B43": {
+      "direction": "IN"
+    },
+    "DIN_B44": {
+      "direction": "IN"
+    },
+    "DIN_B45": {
+      "direction": "IN"
+    },
+    "DIN_B46": {
+      "direction": "IN"
+    },
+    "DIN_B47": {
+      "direction": "IN"
+    },
+    "DIN_B48": {
+      "direction": "IN"
+    },
+    "DIN_B49": {
+      "direction": "IN"
+    },
+    "DIN_B5": {
+      "direction": "IN"
+    },
+    "DIN_B50": {
+      "direction": "IN"
+    },
+    "DIN_B51": {
+      "direction": "IN"
+    },
+    "DIN_B52": {
+      "direction": "IN"
+    },
+    "DIN_B53": {
+      "direction": "IN"
+    },
+    "DIN_B54": {
+      "direction": "IN"
+    },
+    "DIN_B55": {
+      "direction": "IN"
+    },
+    "DIN_B56": {
+      "direction": "IN"
+    },
+    "DIN_B57": {
+      "direction": "IN"
+    },
+    "DIN_B58": {
+      "direction": "IN"
+    },
+    "DIN_B59": {
+      "direction": "IN"
+    },
+    "DIN_B6": {
+      "direction": "IN"
+    },
+    "DIN_B60": {
+      "direction": "IN"
+    },
+    "DIN_B61": {
+      "direction": "IN"
+    },
+    "DIN_B62": {
+      "direction": "IN"
+    },
+    "DIN_B63": {
+      "direction": "IN"
+    },
+    "DIN_B64": {
+      "direction": "IN"
+    },
+    "DIN_B65": {
+      "direction": "IN"
+    },
+    "DIN_B66": {
+      "direction": "IN"
+    },
+    "DIN_B67": {
+      "direction": "IN"
+    },
+    "DIN_B68": {
+      "direction": "IN"
+    },
+    "DIN_B69": {
+      "direction": "IN"
+    },
+    "DIN_B7": {
+      "direction": "IN"
+    },
+    "DIN_B70": {
+      "direction": "IN"
+    },
+    "DIN_B71": {
+      "direction": "IN"
+    },
+    "DIN_B8": {
+      "direction": "IN"
+    },
+    "DIN_B9": {
+      "direction": "IN"
+    },
+    "DOUT_A0": {
+      "direction": "OUT"
+    },
+    "DOUT_A1": {
+      "direction": "OUT"
+    },
+    "DOUT_A10": {
+      "direction": "OUT"
+    },
+    "DOUT_A11": {
+      "direction": "OUT"
+    },
+    "DOUT_A12": {
+      "direction": "OUT"
+    },
+    "DOUT_A13": {
+      "direction": "OUT"
+    },
+    "DOUT_A14": {
+      "direction": "OUT"
+    },
+    "DOUT_A15": {
+      "direction": "OUT"
+    },
+    "DOUT_A16": {
+      "direction": "OUT"
+    },
+    "DOUT_A17": {
+      "direction": "OUT"
+    },
+    "DOUT_A18": {
+      "direction": "OUT"
+    },
+    "DOUT_A19": {
+      "direction": "OUT"
+    },
+    "DOUT_A2": {
+      "direction": "OUT"
+    },
+    "DOUT_A20": {
+      "direction": "OUT"
+    },
+    "DOUT_A21": {
+      "direction": "OUT"
+    },
+    "DOUT_A22": {
+      "direction": "OUT"
+    },
+    "DOUT_A23": {
+      "direction": "OUT"
+    },
+    "DOUT_A24": {
+      "direction": "OUT"
+    },
+    "DOUT_A25": {
+      "direction": "OUT"
+    },
+    "DOUT_A26": {
+      "direction": "OUT"
+    },
+    "DOUT_A27": {
+      "direction": "OUT"
+    },
+    "DOUT_A28": {
+      "direction": "OUT"
+    },
+    "DOUT_A29": {
+      "direction": "OUT"
+    },
+    "DOUT_A3": {
+      "direction": "OUT"
+    },
+    "DOUT_A30": {
+      "direction": "OUT"
+    },
+    "DOUT_A31": {
+      "direction": "OUT"
+    },
+    "DOUT_A32": {
+      "direction": "OUT"
+    },
+    "DOUT_A33": {
+      "direction": "OUT"
+    },
+    "DOUT_A34": {
+      "direction": "OUT"
+    },
+    "DOUT_A35": {
+      "direction": "OUT"
+    },
+    "DOUT_A36": {
+      "direction": "OUT"
+    },
+    "DOUT_A37": {
+      "direction": "OUT"
+    },
+    "DOUT_A38": {
+      "direction": "OUT"
+    },
+    "DOUT_A39": {
+      "direction": "OUT"
+    },
+    "DOUT_A4": {
+      "direction": "OUT"
+    },
+    "DOUT_A40": {
+      "direction": "OUT"
+    },
+    "DOUT_A41": {
+      "direction": "OUT"
+    },
+    "DOUT_A42": {
+      "direction": "OUT"
+    },
+    "DOUT_A43": {
+      "direction": "OUT"
+    },
+    "DOUT_A44": {
+      "direction": "OUT"
+    },
+    "DOUT_A45": {
+      "direction": "OUT"
+    },
+    "DOUT_A46": {
+      "direction": "OUT"
+    },
+    "DOUT_A47": {
+      "direction": "OUT"
+    },
+    "DOUT_A48": {
+      "direction": "OUT"
+    },
+    "DOUT_A49": {
+      "direction": "OUT"
+    },
+    "DOUT_A5": {
+      "direction": "OUT"
+    },
+    "DOUT_A50": {
+      "direction": "OUT"
+    },
+    "DOUT_A51": {
+      "direction": "OUT"
+    },
+    "DOUT_A52": {
+      "direction": "OUT"
+    },
+    "DOUT_A53": {
+      "direction": "OUT"
+    },
+    "DOUT_A54": {
+      "direction": "OUT"
+    },
+    "DOUT_A55": {
+      "direction": "OUT"
+    },
+    "DOUT_A56": {
+      "direction": "OUT"
+    },
+    "DOUT_A57": {
+      "direction": "OUT"
+    },
+    "DOUT_A58": {
+      "direction": "OUT"
+    },
+    "DOUT_A59": {
+      "direction": "OUT"
+    },
+    "DOUT_A6": {
+      "direction": "OUT"
+    },
+    "DOUT_A60": {
+      "direction": "OUT"
+    },
+    "DOUT_A61": {
+      "direction": "OUT"
+    },
+    "DOUT_A62": {
+      "direction": "OUT"
+    },
+    "DOUT_A63": {
+      "direction": "OUT"
+    },
+    "DOUT_A64": {
+      "direction": "OUT"
+    },
+    "DOUT_A65": {
+      "direction": "OUT"
+    },
+    "DOUT_A66": {
+      "direction": "OUT"
+    },
+    "DOUT_A67": {
+      "direction": "OUT"
+    },
+    "DOUT_A68": {
+      "direction": "OUT"
+    },
+    "DOUT_A69": {
+      "direction": "OUT"
+    },
+    "DOUT_A7": {
+      "direction": "OUT"
+    },
+    "DOUT_A70": {
+      "direction": "OUT"
+    },
+    "DOUT_A71": {
+      "direction": "OUT"
+    },
+    "DOUT_A8": {
+      "direction": "OUT"
+    },
+    "DOUT_A9": {
+      "direction": "OUT"
+    },
+    "DOUT_B0": {
+      "direction": "OUT"
+    },
+    "DOUT_B1": {
+      "direction": "OUT"
+    },
+    "DOUT_B10": {
+      "direction": "OUT"
+    },
+    "DOUT_B11": {
+      "direction": "OUT"
+    },
+    "DOUT_B12": {
+      "direction": "OUT"
+    },
+    "DOUT_B13": {
+      "direction": "OUT"
+    },
+    "DOUT_B14": {
+      "direction": "OUT"
+    },
+    "DOUT_B15": {
+      "direction": "OUT"
+    },
+    "DOUT_B16": {
+      "direction": "OUT"
+    },
+    "DOUT_B17": {
+      "direction": "OUT"
+    },
+    "DOUT_B18": {
+      "direction": "OUT"
+    },
+    "DOUT_B19": {
+      "direction": "OUT"
+    },
+    "DOUT_B2": {
+      "direction": "OUT"
+    },
+    "DOUT_B20": {
+      "direction": "OUT"
+    },
+    "DOUT_B21": {
+      "direction": "OUT"
+    },
+    "DOUT_B22": {
+      "direction": "OUT"
+    },
+    "DOUT_B23": {
+      "direction": "OUT"
+    },
+    "DOUT_B24": {
+      "direction": "OUT"
+    },
+    "DOUT_B25": {
+      "direction": "OUT"
+    },
+    "DOUT_B26": {
+      "direction": "OUT"
+    },
+    "DOUT_B27": {
+      "direction": "OUT"
+    },
+    "DOUT_B28": {
+      "direction": "OUT"
+    },
+    "DOUT_B29": {
+      "direction": "OUT"
+    },
+    "DOUT_B3": {
+      "direction": "OUT"
+    },
+    "DOUT_B30": {
+      "direction": "OUT"
+    },
+    "DOUT_B31": {
+      "direction": "OUT"
+    },
+    "DOUT_B32": {
+      "direction": "OUT"
+    },
+    "DOUT_B33": {
+      "direction": "OUT"
+    },
+    "DOUT_B34": {
+      "direction": "OUT"
+    },
+    "DOUT_B35": {
+      "direction": "OUT"
+    },
+    "DOUT_B36": {
+      "direction": "OUT"
+    },
+    "DOUT_B37": {
+      "direction": "OUT"
+    },
+    "DOUT_B38": {
+      "direction": "OUT"
+    },
+    "DOUT_B39": {
+      "direction": "OUT"
+    },
+    "DOUT_B4": {
+      "direction": "OUT"
+    },
+    "DOUT_B40": {
+      "direction": "OUT"
+    },
+    "DOUT_B41": {
+      "direction": "OUT"
+    },
+    "DOUT_B42": {
+      "direction": "OUT"
+    },
+    "DOUT_B43": {
+      "direction": "OUT"
+    },
+    "DOUT_B44": {
+      "direction": "OUT"
+    },
+    "DOUT_B45": {
+      "direction": "OUT"
+    },
+    "DOUT_B46": {
+      "direction": "OUT"
+    },
+    "DOUT_B47": {
+      "direction": "OUT"
+    },
+    "DOUT_B48": {
+      "direction": "OUT"
+    },
+    "DOUT_B49": {
+      "direction": "OUT"
+    },
+    "DOUT_B5": {
+      "direction": "OUT"
+    },
+    "DOUT_B50": {
+      "direction": "OUT"
+    },
+    "DOUT_B51": {
+      "direction": "OUT"
+    },
+    "DOUT_B52": {
+      "direction": "OUT"
+    },
+    "DOUT_B53": {
+      "direction": "OUT"
+    },
+    "DOUT_B54": {
+      "direction": "OUT"
+    },
+    "DOUT_B55": {
+      "direction": "OUT"
+    },
+    "DOUT_B56": {
+      "direction": "OUT"
+    },
+    "DOUT_B57": {
+      "direction": "OUT"
+    },
+    "DOUT_B58": {
+      "direction": "OUT"
+    },
+    "DOUT_B59": {
+      "direction": "OUT"
+    },
+    "DOUT_B6": {
+      "direction": "OUT"
+    },
+    "DOUT_B60": {
+      "direction": "OUT"
+    },
+    "DOUT_B61": {
+      "direction": "OUT"
+    },
+    "DOUT_B62": {
+      "direction": "OUT"
+    },
+    "DOUT_B63": {
+      "direction": "OUT"
+    },
+    "DOUT_B64": {
+      "direction": "OUT"
+    },
+    "DOUT_B65": {
+      "direction": "OUT"
+    },
+    "DOUT_B66": {
+      "direction": "OUT"
+    },
+    "DOUT_B67": {
+      "direction": "OUT"
+    },
+    "DOUT_B68": {
+      "direction": "OUT"
+    },
+    "DOUT_B69": {
+      "direction": "OUT"
+    },
+    "DOUT_B7": {
+      "direction": "OUT"
+    },
+    "DOUT_B70": {
+      "direction": "OUT"
+    },
+    "DOUT_B71": {
+      "direction": "OUT"
+    },
+    "DOUT_B8": {
+      "direction": "OUT"
+    },
+    "DOUT_B9": {
+      "direction": "OUT"
+    },
+    "EN_A": {
+      "direction": "IN"
+    },
+    "EN_B": {
+      "direction": "IN"
+    },
+    "INJECT_DBITERR_A": {
+      "direction": "IN"
+    },
+    "INJECT_DBITERR_B": {
+      "direction": "IN"
+    },
+    "INJECT_SBITERR_A": {
+      "direction": "IN"
+    },
+    "INJECT_SBITERR_B": {
+      "direction": "IN"
+    },
+    "OREG_CAS_CE_A": {
+      "direction": "IN"
+    },
+    "OREG_CAS_CE_B": {
+      "direction": "IN"
+    },
+    "OREG_CE_A": {
+      "direction": "IN"
+    },
+    "OREG_CE_B": {
+      "direction": "IN"
+    },
+    "OREG_ECC_CE_A": {
+      "direction": "IN"
+    },
+    "OREG_ECC_CE_B": {
+      "direction": "IN"
+    },
+    "RDACCESS_A": {
+      "direction": "OUT"
+    },
+    "RDACCESS_B": {
+      "direction": "OUT"
+    },
+    "RDB_WR_A": {
+      "direction": "IN"
+    },
+    "RDB_WR_B": {
+      "direction": "IN"
+    },
+    "RST_A": {
+      "direction": "IN"
+    },
+    "RST_B": {
+      "direction": "IN"
+    },
+    "SBITERR_A": {
+      "direction": "OUT"
+    },
+    "SBITERR_B": {
+      "direction": "OUT"
+    },
+    "SHUTDOWN": {
+      "direction": "IN"
+    },
+    "SLEEP": {
+      "direction": "IN"
+    },
+    "TST_DEEPSLEEP_OUT": {
+      "direction": "OUT"
+    },
+    "TST_RING_ENB": {
+      "direction": "IN"
+    },
+    "TST_RING_OUT": {
+      "direction": "OUT"
+    },
+    "TST_RING_STARTB": {
+      "direction": "IN"
+    },
+    "TST_SHUTDOWN_OUT": {
+      "direction": "OUT"
+    },
+    "TST_SLEEP_OUT": {
+      "direction": "OUT"
+    }
+  },
+  "site_pips": {
+    "URAM_OPTINV_INST_CLK:CLK": {
+      "from_pin": "CLK",
+      "to_pin": "CLK_OUT"
+    },
+    "URAM_OPTINV_INST_EN_A:I": {
+      "from_pin": "I",
+      "to_pin": "O"
+    },
+    "URAM_OPTINV_INST_EN_B:I": {
+      "from_pin": "I",
+      "to_pin": "O"
+    },
+    "URAM_OPTINV_INST_RDB_WR_A:I": {
+      "from_pin": "I",
+      "to_pin": "O"
+    },
+    "URAM_OPTINV_INST_RDB_WR_B:I": {
+      "from_pin": "I",
+      "to_pin": "O"
+    },
+    "URAM_OPTINV_INST_RST_A:I": {
+      "from_pin": "I",
+      "to_pin": "O"
+    },
+    "URAM_OPTINV_INST_RST_B:I": {
+      "from_pin": "I",
+      "to_pin": "O"
+    }
+  },
+  "type": "URAM288"
+}

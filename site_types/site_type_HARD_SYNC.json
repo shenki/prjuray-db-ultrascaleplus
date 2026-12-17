@@ -1,0 +1,34 @@
+{
+  "alternate_types": [],
+  "bels": {
+    "SYN_OPTINV_CLK": {
+      "is_routing": "1",
+      "type": "HARD_SYNC_SYNC_OPTINV"
+    },
+    "SYN_UNIT": {
+      "is_routing": "0",
+      "type": "HARD_SYNC_SYNC_UNIT"
+    }
+  },
+  "site_pins": {
+    "CLK": {
+      "direction": "IN"
+    },
+    "DIN": {
+      "direction": "IN"
+    },
+    "DOUT": {
+      "direction": "OUT"
+    },
+    "SR": {
+      "direction": "IN"
+    }
+  },
+  "site_pips": {
+    "SYN_OPTINV_CLK:CLK_PREINV": {
+      "from_pin": "CLK_PREINV",
+      "to_pin": "CLK"
+    }
+  },
+  "type": "HARD_SYNC"
+}

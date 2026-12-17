@@ -1,0 +1,12 @@
+{
+  "alternate_types": [],
+  "bels": {
+    "CFGIO_I": {
+      "is_routing": "0",
+      "type": "CFGIO_BEL"
+    }
+  },
+  "site_pins": {},
+  "site_pips": {},
+  "type": "CFGIO_SITE"
+}

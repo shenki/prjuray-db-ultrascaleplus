@@ -1,0 +1,12 @@
+{
+  "alternate_types": [],
+  "bels": {
+    "BIAS": {
+      "is_routing": "0",
+      "type": "HPIO_BIAS"
+    }
+  },
+  "site_pins": {},
+  "site_pips": {},
+  "type": "BIAS"
+}

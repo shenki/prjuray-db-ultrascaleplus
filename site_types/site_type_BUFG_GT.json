@@ -1,0 +1,40 @@
+{
+  "alternate_types": [],
+  "bels": {
+    "BUFG_GT": {
+      "is_routing": "0",
+      "type": "BUFG_GT_BUFG_GT"
+    }
+  },
+  "site_pins": {
+    "CE": {
+      "direction": "IN"
+    },
+    "CEMASK": {
+      "direction": "IN"
+    },
+    "CLK_IN": {
+      "direction": "IN"
+    },
+    "CLK_OUT": {
+      "direction": "OUT"
+    },
+    "DIV0": {
+      "direction": "IN"
+    },
+    "DIV1": {
+      "direction": "IN"
+    },
+    "DIV2": {
+      "direction": "IN"
+    },
+    "RSTMASK": {
+      "direction": "IN"
+    },
+    "RST_PRE_OPTINV": {
+      "direction": "IN"
+    }
+  },
+  "site_pips": {},
+  "type": "BUFG_GT"
+}
