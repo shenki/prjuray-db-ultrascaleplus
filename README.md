@@ -20,6 +20,7 @@ send reports and changes to the Project U-Ray repository.
 | `registers.db`, `registers.txt` | configuration register settings (`BITSTREAM.*` properties) |
 | `<die>/tilegrid.json` | per die: every tile with its type, grid position and bit ranges (frame base address, frame count, bit offset and bit count within the frames) |
 | `<die>/colmap.json` | per die: grid column to frame column map |
+| `<die>/frames.json` (12 files), `devices.json` | per die: the frame addresses of the device in bitstream order, as runs of consecutive addresses, read from a Vivado per-frame bitstream (export_frames.py) -- what a writer or reader of normal bitstreams needs, since those name only the first frame of a run; `devices.json` maps a device to its die directory and, where one was read from a bitstream of that device, its IDCODE |
 
 Tile types found only at the bottom and top edge of a clock region row, which
 have a different layout at each edge, split into two types: the top instances
